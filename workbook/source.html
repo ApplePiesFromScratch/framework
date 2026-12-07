@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Formal Systems Engineering: A V, G, theta Workbook</title>
+<style>
+  @page { margin: 2.2cm 2.4cm; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 11.5pt;
+    line-height: 1.55;
+    color: #1a1a1a;
+    max-width: 100%;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #0d1f14;
+  }
+  .titlepage {
+    page-break-after: always;
+    text-align: center;
+    padding-top: 22%;
+  }
+  .titlepage .kicker {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 11pt;
+    color: #4a7a5e;
+    margin-bottom: 18px;
+  }
+  .titlepage h1 {
+    font-size: 32pt;
+    margin: 0 0 10px 0;
+    line-height: 1.15;
+  }
+  .titlepage .subtitle {
+    font-size: 15pt;
+    color: #444;
+    font-style: italic;
+    margin-bottom: 60px;
+  }
+  .titlepage .byline {
+    font-size: 11pt;
+    color: #555;
+    margin-top: 90px;
+  }
+  .module { page-break-before: always; }
+  .module-kicker {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 10pt;
+    color: #4a7a5e;
+  }
+  .module h2 {
+    font-size: 24pt;
+    margin-top: 4px;
+    border-bottom: 3px solid #0d1f14;
+    padding-bottom: 8px;
+  }
+  .module h3 {
+    font-size: 14pt;
+    color: #0d1f14;
+    margin-top: 28px;
+    border-left: 4px solid #4a7a5e;
+    padding-left: 10px;
+  }
+  .chalkboard {
+    background: #16332a;
+    color: #e9f5ee;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin: 18px 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 10.3pt;
+    line-height: 1.5;
+    page-break-inside: avoid;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .chalkboard .label {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 9pt;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #9fd9b8;
+    margin-bottom: 8px;
+    display: block;
+  }
+  .chalkboard pre { margin: 4px 0; white-space: pre-wrap; }
+  .chalkboard .result { color: #ffe27a; }
+  .tier {
+    display: inline-block;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    color: white;
+    margin-left: 6px;
+  }
+  .tier.FORCED { background: #2e7d4f; }
+  .tier.EMPIRICAL { background: #2b6cb0; }
+  .tier.ANALOGY { background: #7b4fa6; }
+  .tier.STIPULATED { background: #b7791f; }
+  .exercise {
+    background: #f4f4f0;
+    border-left: 4px solid #0d1f14;
+    padding: 12px 16px;
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+  .exercise .exnum { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: bold; color: #0d1f14; }
+  .answer {
+    background: #fdf6e3;
+    border-left: 4px solid #b7791f;
+    padding: 10px 16px;
+    margin: 8px 0 16px 0;
+    font-size: 10.7pt;
+  }
+  .answer .label { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: bold; color: #8a5a10; font-size: 9pt; letter-spacing: 1px; text-transform: uppercase; }
+  .askyourself {
+    background: #eef3ff;
+    border: 1px dashed #4a6fa5;
+    padding: 12px 16px;
+    margin: 16px 0;
+    font-style: italic;
+  }
+  .askyourself .label { font-style: normal; font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: bold; color: #2c4a7a; font-size: 9pt; letter-spacing: 1px; text-transform: uppercase; }
+  code, .inline-code { font-family: 'Courier New', monospace; background: #f0f0ea; padding: 1px 5px; border-radius: 3px; font-size: 10pt; }
+  table.datatable { border-collapse: collapse; margin: 14px 0; font-family: 'Courier New', monospace; font-size: 10pt; }
+  table.datatable th, table.datatable td { border: 1px solid #ccc; padding: 5px 12px; text-align: center; }
+  table.datatable th { background: #e9ece8; font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: bold; }
+  .stops {
+    background: #fbfbf9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin-top: 24px;
+    font-size: 10.5pt;
+  }
+  .stops h4 { margin-top: 0; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 10pt; text-transform: uppercase; letter-spacing: 1px; color: #666; }
+  blockquote.pull {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-style: italic;
+    font-size: 12.5pt;
+    color: #0d1f14;
+    border-left: 3px solid #4a7a5e;
+    padding-left: 16px;
+    margin: 24px 10px;
+  }
+</style>
+</head>
+<body>
+
+<div class="titlepage">
+  <div class="kicker">A Workbook</div>
+  <h1>Formal Systems Engineering</h1>
+  <div class="subtitle">Starting From Zero: Build The Math As You Learn The Method</div>
+  <div style="margin-top: 50px; font-family: 'Courier New', monospace; font-size: 10pt; color: #666;">
+    P / G &rarr; Q
+  </div>
+  <div class="byline">
+    Companion code: workbook_verified.py. Run it before you trust a single number in this book<br>
+    Every chalkboard names its test. The book grades itself in the final chapter.
+  </div>
+</div>
+
+<div class="module">
+<div class="module-kicker">Before Module 0</div>
+<h2>How To Read This Book</h2>
+<p>Every claim in this book is labeled with a tier. The labels say exactly how much weight the claim can hold.</p>
+<table class="datatable" style="width:100%;">
+<tr><th>Tier</th><th style="text-align:left;">Meaning</th></tr>
+<tr><td><span class="tier FORCED">FORCED</span></td><td style="text-align:left;">Checked by complete enumeration or direct construction. Run <code>workbook_verified.py</code> and watch it pass.</td></tr>
+<tr><td><span class="tier EMPIRICAL">EMPIRICAL</span></td><td style="text-align:left;">A measured fact about the world, cited to its source.</td></tr>
+<tr><td><span class="tier ANALOGY">ANALOGY</span></td><td style="text-align:left;">A correspondence that holds inside one stated construction. Never claimed beyond it.</td></tr>
+<tr><td><span class="tier STIPULATED">STIPULATED</span></td><td style="text-align:left;">A design choice. It could have gone another way. The alternative is shown so you know it's a choice.</td></tr>
+</table>
+<p>When a chalkboard is stamped <span class="tier FORCED">FORCED</span> with a test name under it, that test lives in <code>workbook_verified.py</code>, in this same folder. Open it, find the test, run it, watch it pass. If you cannot run the check, this book has not earned your belief yet. That contract runs both ways: the same tools that back this book's claims are the tools you use to catch its mistakes, and they ship right next to it.</p>
+<p>One more thing this book is not. It is not the territory. A formal system is a map: a choice of what to represent, what to leave out, and what the representation costs. Maps get engineered, reviewed, and revised when they stop fitting. The moment a map asks for belief instead of testing, put it down. That includes this one.</p>
+<blockquote class="pull">You do not need a mathematics background to start this book. You need to be able to read a table, run a small piece of code, and check that a number matches what the page says. Everything past that point gets built from nothing but those three abilities, one module at a time.</blockquote>
+<h3>The shape every module repeats</h3>
+<p>Every module in this book, without exception, opens the same way, before a single piece of content shows up:</p>
+<table class="datatable" style="width:100%;">
+<tr><th>V</th><td style="text-align:left;">the finite, named list of values allowed to appear</td></tr>
+<tr><th>G</th><td style="text-align:left;">the operations you're allowed to run on them</td></tr>
+<tr><th>&theta;</th><td style="text-align:left;">what counts as accepted, and what happens to anything that doesn't fit</td></tr>
+</table>
+<p>One operator ties all three together, and it never changes across the whole book: <code>P / G &rarr; Q</code>. A pattern, isolated under a gradient, produces a result. Different modules put different content into <code>V</code>, <code>G</code>, and <code>&theta;</code>. The machine underneath is the same machine, every time.</p>
+
+<p>The slash is not, in general, division. Read <code>P / G</code> as "P, isolated by G": reconfiguration under whatever constraint G names. In Module 0, G is <code>insert_coin</code> -- the move, not the coin -- and <code>P / G</code> is the machine reading a running total against that move; nothing gets divided. In Module 4, something different happens: G is a rate channel, and isolating P by G cashes out as literal arithmetic division, <code>top.r / bottom.r</code>. That is not the notation colliding with a coincidence. It is what the general operator specializes to on the one carrier where the constraint you are isolating against is itself a rate. Everywhere else in this book, do not reach for a calculator when you see the slash.</p>
+</div>
+
+<div class="module">
+<div class="module-kicker">Module 0</div>
+<h2>The Method, Before Any Math</h2>
+<p>Picture a vending machine. It takes nickels, dimes, and quarters. A snack costs 35 cents. You put coins in one at a time until you've paid enough, then it gives you the snack.</p>
+<p>You already know, without anyone teaching you, that a foreign coin gets rejected rather than silently treated as a nickel, that a quarter and a dime together buys the snack, and that a nickel alone does not. That is the entire method this module is about to put words to.</p>
+<h3>V: the list of things the machine looks at</h3>
+<p><code>V = {5, 10, 25}</code>. Nickel, dime, quarter. Not "any coin." These specific values, in cents, and nothing else.</p>
+<h3>G: the one move the machine allows</h3>
+<div class="chalkboard">
+<span class="label">code: insert_coin</span>
+<pre>def insert_coin(total, coin):
+    if coin not in V:
+        return total, "REFUSE: not a coin this machine reads"
+    return total + coin, "accepted"</pre>
+</div>
+<h3>&theta;: what counts as done</h3>
+<p><code>&theta;</code> does two jobs, always. First: what counts as finished. Here, <code>total &ge; 35</code> dispenses the snack. Second: what happens to something that doesn't belong. A foreign coin gets refused, not quietly folded in as if it were legal.</p>
+<div class="chalkboard">
+<span class="label">run: module_00_method.py</span>
+<pre>insert 10c -> total=10  [accepted]
+insert 25c -> total=35  [accepted]
+theta satisfied: DISPENSE SNACK
+
+insert 3c token -> total stays 0  [REFUSE: not a coin this machine reads]</pre>
+</div>
+<h3>Closure: the question every later module keeps asking</h3>
+<p>If you only ever make legal moves, can the machine end up somewhere that doesn't make sense? For this machine, every coin in <code>V</code> is positive, so adding them can only grow the total. Checked by brute force rather than just trusted:</p>
+<div class="chalkboard">
+<span class="label">closure check, 8 coins deep <span class="tier FORCED">FORCED</span></span>
+<pre>reachable totals: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, ...]
+all sane (nobody owes negative money): True</pre>
+</div>
+<h3>Now break it on purpose</h3>
+<p>Real vending machines have a refund button. Add one carelessly, the way it's tempting to, and watch exactly what happens when a legal-looking move is never checked against <code>&theta;</code>.</p>
+<div class="chalkboard">
+<span class="label">the BROKEN refund button, with no guard at all</span>
+<pre>insert 25c -> total=25
+refund 25c -> total=0    [refunded (no check!)]
+refund 10c -> total=<span class="result">-10</span>   [refunded (no check!)]</pre>
+</div>
+<p>The total now sits at &minus;10. The machine "owes" ten cents to nobody, with no receipt, no record, no decision anyone made on purpose. Nothing crashed. Nothing complained. It just quietly left the list of totals that make sense and kept running as if everything were fine.</p>
+<p>This is the single most important failure shape in the entire book. Every historical patch covered from here to the calculus module has a version of this exact mistake in its history, wearing harder notation. You just watched it happen on a vending machine, where it's obvious.</p>
+<h3>The two honest fixes: only ever two</h3>
+<p><strong>Fix A.</strong> Refuse the move. The machine says "I can't do that" instead of quietly doing something that doesn't make sense.</p>
+<p><strong>Fix B.</strong> Grow <code>V</code> on purpose, out loud, and pay for it. If "the machine can owe money" is a state you actually want, say so: add a receipt slip that prints every time it happens, so it's a tracked, decided feature, not an accident nobody notices.</p>
+<div class="chalkboard">
+<span class="label">Fix A applied <span class="tier FORCED">FORCED</span> (test: module_00 checkpoint 3)</span>
+<pre>insert 25c -> total=25
+refund 25c -> total=0    [refunded]
+refund 10c -> total=0    [REFUSE: can't refund more than was inserted]</pre>
+</div>
+<div class="exercise"><span class="exnum">Exercise 0.1.</span> Design a coffee-shop loyalty card: buy 9 coffees, the 10th is free. Write its <code>V</code>, its <code>G</code>, and its <code>&theta;</code>. What move would "leave V" if a careless implementation allowed it?</div>
+<div class="answer"><span class="label">Answer</span> V = {0,1,...,9} (punches so far). G = punch() adding one punch. &theta;: at 9 punches, the next visit is free and the counter resets to 0, not 10. A careless implementation that lets punch() run past 9 without resetting has left V the same way the broken refund button did: the counter now reads something (10, 11...) that the loyalty program's own rules never defined a meaning for.</div>
+<div class="exercise"><span class="exnum">Exercise 0.2.</span> Which of the two honest fixes would you pick for the loyalty card, and why might a business actually prefer the other one?</div>
+<div class="answer"><span class="label">Answer</span> Fix A (refuse: cap the counter at 9, reset on the free coffee) keeps the system simple and matches what customers expect. Fix B (grow V to allow a counter that "rolls over" and tracks bonus punches for a future promotion) is a real, defensible choice too, but only if it's a business decision made on purpose, with the new states named, not a silent side effect of nobody capping the counter.</div>
+<div class="stops"><h4>What Module 0 does not cover</h4><p>No mathematical content. On purpose. This module is the shape everything else gets poured into, not a preview of the content itself. Module 1 puts real content into <code>V</code>, <code>G</code>, and <code>&theta;</code> for the first time.</p></div>
+</div>
+
+<div class="module">
+<div class="module-kicker">Module 1</div>
+<h2>Two-Valued Logic: Where Everyone Starts</h2>
+<p>A light switch is ON or OFF. Nothing in between, nothing else allowed. That is a carrier: the complete list of values something is permitted to take.</p>
+<h3>V: the carrier</h3>
+<p><code>V = {0, 1}</code>. Call 0 "false" and 1 "true" if you like; the names are for you, not for the arithmetic. What matters is that these two values, and only these two, are legal.</p>
+<h3>G: three operations, and a hidden second choice inside one of them</h3>
+<p><code>NOT(v) = 1 &minus; v</code> is a flip. Nobody argues about it. <code>OR(a,b) = max(a,b)</code>: at least one input holds. Those two are uncontroversial.</p>
+<p><code>AND</code> is where it gets interesting, because there are two entirely reasonable ways to build "both must hold," and this module's whole point is that you cannot tell them apart yet.</p>
+<div class="chalkboard">
+<span class="label">two designs for AND</span>
+<pre>AND_min(a, b)  = min(a, b)     "both hold, via the weaker one"
+AND_prod(a, b) = a * b          "both hold, via multiplication"</pre>
+</div>
+<h3>Do they agree?</h3>
+<div class="chalkboard">
+<span class="label">enumerate all four inputs on V2 <span class="tier FORCED">FORCED</span> (test: m1_agree_on_v2)</span>
+<pre>AND_min:   (0,0)->0  (0,1)->0  (1,0)->0  (1,1)->1
+AND_prod:  (0,0)->0  (0,1)->0  (1,0)->0  (1,1)->1
+
+tables identical: <span class="result">True</span></pre>
+</div>
+<p>Two genuinely different designs, checked on every one of the four possible inputs, produce the exact same table. On this carrier, there is no way to tell them apart. Hold onto that. Module 2 breaks it.</p>
+<h3>&theta;: closure, checked, not assumed</h3>
+<p>An operation is only legal on <code>V</code> if every output it can produce is also in <code>V</code>. Check both designs by brute force:</p>
+<div class="chalkboard">
+<span class="label">closure audit <span class="tier FORCED">FORCED</span> (test: m1_closure_min, m1_closure_prod)</span>
+<pre>AND_min  closes on {0,1}: True
+AND_prod closes on {0,1}: True</pre>
+</div>
+<p>Why check something this obvious? Because in Module 2, the exact same audit, run on a slightly bigger carrier, catches a real leak. The habit of checking closure before trusting an operation is the entire payoff of doing it here first, where nothing goes wrong.</p>
+<h3>The laws, forced by the arithmetic</h3>
+<div class="chalkboard">
+<span class="label">Law of Non-Contradiction <span class="tier FORCED">FORCED</span> (test: m1_lnc)</span>
+<pre>LNC: AND(v, NOT(v)) = 0, for every v in V
+
+v=0: AND(0, NOT(0)) = AND(0,1) = min(0,1) = 0   check
+v=1: AND(1, NOT(1)) = AND(1,0) = min(1,0) = 0   check
+
+Both values checked. LNC holds on {0,1}. <span class="result">True</span></pre>
+</div>
+<div class="chalkboard">
+<span class="label">Law of Excluded Middle <span class="tier FORCED">FORCED</span> (test: m1_lem)</span>
+<pre>LEM: OR(v, NOT(v)) = 1, for every v in V
+
+v=0: OR(0,1) = 1   check
+v=1: OR(1,0) = 1   check
+
+LEM holds on {0,1}. <span class="result">True</span></pre>
+</div>
+<p>These aren't handed down. They fall out of testing two values against a formula. A carrier this small is small enough to check completely, by hand, which is exactly why it's the traditional starting point. What gets left unsaid is that "completely, by hand" only worked because <code>V</code> had two elements. Module 2 adds one more.</p>
+<h3>A fourth operator, built for free</h3>
+<p><code>A &rarr; B</code> ("if A then B") is not a new primitive. It's <code>OR(NOT(A), B)</code>:</p>
+<div class="chalkboard">
+<span class="label">implication, enumerated <span class="tier FORCED">FORCED</span> (test: m1_implies)</span>
+<pre>(0,0) -> 1     (0,1) -> 1     (1,0) -> 0     (1,1) -> 1
+
+False only when A=1 and B=0. Exactly what "implies" should mean.
+No fourth primitive was needed. It was built from the three you had.</pre>
+</div>
+<div class="askyourself"><span class="label">Ask yourself, before reading on</span> Without running anything: does <code>NOT(NOT(v)) = v</code> hold for every v in {0,1}? Write out both cases by hand, then check your answer against the chalkboard in Module 2. The same law reappears there on a bigger carrier.</div>
+<div class="exercise"><span class="exnum">Exercise 1.1.</span> Build the complete truth table for OR on V2 by hand, then check it against <code>max(a,b)</code> for all four inputs.</div>
+<div class="answer"><span class="label">Answer</span> (0,0)&rarr;0, (0,1)&rarr;1, (1,0)&rarr;1, (1,1)&rarr;1. Four checks, matching max(a,b) at every one: the whole proof technique of this book, in miniature.</div>
+<div class="exercise"><span class="exnum">Exercise 1.2.</span> Is there a third design for AND on V2, different from both <code>min</code> and product, that still closes and still agrees with them on all four inputs?</div>
+<div class="answer"><span class="label">Answer</span> Any function matching the table (0,0)&rarr;0, (0,1)&rarr;0, (1,0)&rarr;0, (1,1)&rarr;1 agrees by definition, since there's only one such table on two inputs and two outputs, so every "different design" that closes and agrees is secretly the same table wearing a different formula. This is worth noticing now: on V2, "different design, same table" and "same operation" are indistinguishable. That indistinguishability is exactly what breaks in Module 2.</div>
+<div class="stops"><h4>What Module 1 does not cover</h4><p>Whether <code>AND_min</code> and <code>AND_prod</code> are really the same operation, or two operations that happen to agree on a carrier too small to tell them apart. That question has an answer, and Module 2 is where you get it.</p></div>
+</div>
+
+<div class="module">
+<div class="module-kicker">Module 2</div>
+<h2>Three-Valued Logic: Where They Split</h2>
+<p>Add one value to the carrier. Not a new kind of value. Just a third point on the same line, sitting between false and true.</p>
+<h3>V: one value richer</h3>
+<p><code>V = {0, &frac12;, 1}</code>. Same two endpoints as Module 1, plus a midpoint. Nothing about <code>NOT</code>, <code>AND</code>, or <code>OR</code> has been told to change yet.</p>
+<h3>The trap, run first, on purpose</h3>
+<p>Multiplying truth values feels natural, so take <code>AND = AND_prod</code> and see what happens at the midpoint.</p>
+<div class="chalkboard">
+<span class="label">closure audit <span class="tier FORCED">FORCED</span> (test: m2_closure_prod)</span>
+<pre>AND_prod(&frac12;, &frac12;) = &frac12; &times; &frac12; = <span class="result">1/4</span>
+
+Is 1/4 in {0, 1/2, 1}?  No.
+
+closure audit: LEAK at (1/2, 1/2) -> 1/4
+AND_prod does NOT close on this carrier.</pre>
+</div>
+<p>A machine that read perfectly on paper in Module 1 is dead on arrival here. Nobody catches this by reading the formula. It looks completely reasonable. The audit catches it, the same audit run in Module 1 where nothing went wrong.</p>
+<h3>The repair</h3>
+<p>Keep <code>NOT = 1&minus;v</code>. Swap <code>AND</code> to the other Module 1 design, <code>min</code>:</p>
+<div class="chalkboard">
+<span class="label">closure audit, repaired <span class="tier FORCED">FORCED</span> (test: m2_closure_min)</span>
+<pre>AND_min(&frac12;, &frac12;) = min(&frac12;, &frac12;) = &frac12;
+
+Is 1/2 in {0, 1/2, 1}?  Yes.
+
+closure audit: no leaks. Closed.</pre>
+</div>
+<p>This repaired machine has a name: Kleene's strong three-valued logic, K3. The two AND designs that were indistinguishable in Module 1 have just split apart, and the split is exactly what the richer carrier exposed.</p>
+
+<p>Min is a repair that closes. It is not the only one. Lukasiewicz's AND, <code>max(0, a+b-1)</code>, paired with Lukasiewicz's OR, <code>min(1, a+b)</code>, also closes on <code>{0, &frac12;, 1}</code>, checked the same way, by enumeration:</p>
+
+<div class="chalkboard">
+<span class="label">a second closed repair, with a different law table <span class="tier FORCED">FORCED</span></span>
+<pre>AND_luk(a,b) = max(0, a+b-1)     OR_luk(a,b) = min(1, a+b)
+
+closure check on {0, 1/2, 1}: no leaks. Closed.
+
+LEM under (AND_luk, OR_luk, NOT=1-v):
+  v=0:   OR_luk(0, 1)     = 1    check
+  v=1/2: OR_luk(1/2, 1/2) = 1    check
+  v=1:   OR_luk(1, 0)     = 1    check
+
+LEM holds here. It failed under K3. Two different closed
+repairs of the same leak, two different law tables.</pre>
+</div>
+
+<p>K3 is a repair, checked and closed. It was never the only one available, and the choice between K3 and Lukasiewicz logic is exactly the kind of choice this book keeps insisting gets named rather than assumed.</p>
+<h3>The laws, rechecked on the bigger carrier</h3>
+<div class="chalkboard">
+<span class="label">LNC and LEM at the midpoint <span class="tier FORCED">FORCED</span> (test: m2_lnc, m2_lem)</span>
+<pre>LNC: AND(v, NOT(v)) = 0, for every v in V
+
+v=1/2:  NOT(1/2) = 1/2
+        AND(1/2, 1/2) = min(1/2, 1/2) = 1/2   <span class="result">not 0 -- FAILS</span>
+
+One failure is enough. LNC does not hold on {0, 1/2, 1}.
+
+
+LEM: OR(v, NOT(v)) = 1, for every v in V
+
+v=1/2:  OR(1/2, 1/2) = max(1/2, 1/2) = 1/2   <span class="result">not 1 -- FAILS</span>
+
+LEM does not hold either.</pre>
+</div>
+<div class="chalkboard">
+<span class="label">Double Negation, checked on both carriers <span class="tier FORCED">FORCED</span> (test: m2_dn)</span>
+<pre>DN: NOT(NOT(v)) = v
+
+On {0,1}:       0->1->0 check.  1->0->1 check.        holds
+On {0,1/2,1}:   1/2 -> 1/2 -> 1/2 check.               holds
+
+DN survives. It never touched AND or OR -- only the NOT formula,
+which never changed. Change the carrier all you like; while
+NOT=1-v stands, DN stands with it.</pre>
+</div>
+<table class="datatable" style="width:100%; margin-top: 10px;">
+<tr><th>Law</th><th>{0,1}</th><th>{0,&frac12;,1} with K3</th></tr>
+<tr><td>Non-Contradiction</td><td>forced</td><td>fails at &frac12;</td></tr>
+<tr><td>Excluded Middle</td><td>forced</td><td>fails at &frac12;</td></tr>
+<tr><td>Double Negation</td><td>forced</td><td>forced</td></tr>
+</table>
+<p>Same operations kept where they still made sense, one carrier grown by one point, and two of the three laws that felt unshakeable in Module 1 come apart. This is not a flaw in the bigger carrier. It's information the smaller carrier was too small to contain.</p>
+<h3>The sentence that broke logic for two thousand years, run as arithmetic</h3>
+<p>"This sentence is false." Let <code>v</code> be its value. The sentence demands <code>v = NOT(v)</code>.</p>
+<div class="chalkboard">
+<span class="label">the Liar, as a fixed-point search <span class="tier FORCED">FORCED</span> (test: m2_liar_v2, m2_liar_v3)</span>
+<pre>def liar(V): return [v for v in V if v == NOT(v)]
+
+liar({0,1})       -> []          no solution -- not "no philosophical
+                                   answer," no ARITHMETIC solution
+liar({0,1/2,1})   -> [1/2]       exactly one solution</pre>
+</div>
+<p>On the two-value carrier, the equation <code>v = 1&minus;v</code> has no solution in <code>V</code> at all: solving it algebraically gives <code>v = &frac12;</code>, and &frac12; simply isn't an option. The carrier is too small to hold the answer its own operation demands. Grow the carrier by exactly the missing point, and the equation has exactly one root, sitting exactly where you'd predict. The paradox was never a crack in logic itself. It was a value missing from a specific, small, chosen carrier.</p>
+<div class="askyourself"><span class="label">Ask yourself, before reading on</span> The repair kept NOT unchanged and swapped AND. What happens if instead you keep AND=min unchanged and swap NOT to something asymmetric, say NOT(&frac12;):=0 instead of &frac12;? Does LNC still fail at the midpoint? Write your guess down before you compute it.</div>
+<div class="exercise"><span class="exnum">Exercise 2.1.</span> Check LNC on <code>{0, &frac13;, &frac23;, 1}</code> using <code>AND_min</code> and <code>NOT=1-v</code>. Does it hold anywhere in the interior?</div>
+<div class="answer"><span class="label">Answer</span> LNC fails at both interior points: AND(&frac13;, NOT(&frac13;)) = AND(&frac13;,&frac23;) = min(&frac13;,&frac23;) = &frac13; &ne; 0, and symmetrically at &frac23;. Adding interior points doesn't fix LNC. It multiplies the places it fails.</div>
+<div class="exercise"><span class="exnum">Exercise 2.2.</span> A student claims: "If LNC fails somewhere, LEM must fail there too." True in general?</div>
+<div class="answer"><span class="label">Answer</span> Not as a necessity. It only holds because this module's NOT is symmetric (NOT(&frac12;)=&frac12;), which ties the two laws together at the same fixed point. Give NOT an asymmetric definition at the midpoint (NOT(&frac12;):=0 instead of &frac12;) and LNC can hold there (min(&frac12;,0)=0, matching bottom) while LEM fails (max(&frac12;,0)=&frac12;, not top). The two laws are coupled only through whatever NOT you picked: a different design choice, a different coupling.</div>
+<div class="stops"><h4>What Module 2 does not cover</h4><p>Whether growing a carrier is always this clean. It isn't, and it doesn't have to look like adding a midpoint. Module 3 looks at growing a carrier for a completely different reason: not to dissolve a paradox, but because an operation demanded an output the carrier didn't have room for. It shows what happens when the growth is never named out loud.</p></div>
+</div>
+
+<div class="module">
+<div class="module-kicker">Module 3</div>
+<h2>Number Systems: Patches, Named and Unnamed</h2>
+<p>Every number system you've ever used is a carrier that got grown, at some point, to hold an output an older, smaller carrier couldn't. This module looks at three of those growths side by side: one so old nobody thinks of it as a patch anymore, one that gets taught as a metaphysical discovery, and one built fresh, in front of you, so you can watch the difference.</p>
+<h3>The oldest patch, run through Module 0's own test</h3>
+<p>The natural numbers, <code>{0, 1, 2, 3, ...}</code>, are closed under addition and multiplication. Are they closed under subtraction?</p>
+<div class="chalkboard">
+<span class="label">closure audit on the naturals <span class="tier FORCED">FORCED</span> (test: m3_naturals_close_under_sub)</span>
+<pre>for a, b in naturals up to 20:
+    if a - b < 0: LEAK
+
+first leak found at: a=0, b=1  ->  0 - 1 = <span class="result">-1</span>
+
+Naturals do NOT close under subtraction.</pre>
+</div>
+<p>This is Module 0's broken refund button, in the oldest possible clothes. <code>3 &minus; 5</code> demands an answer the naturals have no slot for. The historical fix, negative numbers, is Fix B done honestly: grow <code>V</code> on purpose, name the new values, and subtraction closes again. Nobody alive finds negative numbers unsettling anymore, which is exactly why this is the easiest place to see the pattern before it shows up somewhere less comfortable.</p>
+<h3>Which finite number systems actually work as arithmetic</h3>
+<p>Build the integers mod <code>n</code>, call it <code>Z/n</code>, for several values of <code>n</code>, and ask which ones let you always divide by a nonzero number (the technical name for this is a <em>field</em>).</p>
+<div class="chalkboard">
+<span class="label">field check across nine carriers <span class="tier FORCED">FORCED</span> (test: m3_fields)</span>
+<pre>n:      2     3     4     5     6     7     8     9     10
+field:  True  True  False True  False True  False False False</pre>
+</div>
+<p><code>Z/4</code> and <code>Z/6</code> close under addition and multiplication just fine. Not every nonzero element has a partner that multiplies back to 1.</p>
+<div class="chalkboard">
+<span class="label">2's inverse, checked directly <span class="tier FORCED">FORCED</span> (test: m3_inv2_mod5, m3_inv2_mod4)</span>
+<pre>in Z/5:  is there an x with 2*x = 1 (mod 5)?
+         2*3 = 6 = 1 (mod 5).  x = 3.  <span class="result">Found.</span>
+
+in Z/4:  is there an x with 2*x = 1 (mod 4)?
+         2*0=0  2*1=2  2*2=0  2*3=2.  <span class="result">None equal 1. Not found.</span></pre>
+</div>
+<p>Every field in the table above sits at a prime <code>n</code>. That's not a coincidence you're asked to take on faith. The code above checked all nine by brute enumeration, and the pattern is sitting right there in the output.</p>
+<h3>The patch everyone learns as a discovery</h3>
+<p><code>x&sup2; + 1 = 0</code> has no solution among the real numbers: every real number squared is non-negative, so adding 1 can never reach 0. The historical fix imports a new value, <code>i</code>, defined by <code>i&sup2; = &minus;1</code>, and the reals grow into the complex numbers. That's where the story usually stops, told as if the universe were hiding a number that got found.</p>
+<p>Here's the same equation, on a completely different, much smaller carrier, closed by nothing but arithmetic already on the table:</p>
+<div class="chalkboard">
+<span class="label">roots of x^2+1 in Z/5, by direct search <span class="tier FORCED">FORCED</span> (test: m3_roots_x2+1_mod5)</span>
+<pre>for x in {0,1,2,3,4}: check if x*x + 1 = 0 (mod 5)
+
+x=0: 0+1=1    x=1: 1+1=2    x=2: 4+1=5=0  <span class="result">root</span>
+x=3: 9+1=10=0 <span class="result">root</span>    x=4: 16+1=17=2
+
+roots: {2, 3}</pre>
+</div>
+<p><code>Z/5</code> already contains two roots of <code>x&sup2;+1</code>, no <code>i</code> required, no new value imported from anywhere. They aren't <code>i</code> and <code>&minus;i</code> wearing disguises. They're 2 and 3, plain elements of a carrier that was already closed before anyone went looking for a root.</p>
+<div class="chalkboard">
+<span class="label">the same equation, one carrier over <span class="tier FORCED">FORCED</span> (test: m3_roots_x2+1_mod3)</span>
+<pre>for x in {0,1,2}: check if x*x + 1 = 0 (mod 3)
+
+x=0: 1    x=1: 2    x=2: 5=2
+
+roots: <span class="result">{} -- empty. Does not split here.</span></pre>
+</div>
+<p>Same equation, one carrier smaller, and it doesn't split at all. Whether <code>x&sup2;+1</code> has a root depends entirely on which carrier you asked the question in. Nobody thinks Z/5's roots (2 and 3) are more real than the complex numbers' roots (<code>i</code> and <code>&minus;i</code>), and nobody should think it goes the other way either. Both are legitimate, different, engineered carriers, grown to hold different outputs, and both are honest about the growth. That honesty, not the specific new value, is the actual lesson.</p>
+<div class="askyourself"><span class="label">Ask yourself, before reading on</span> Z/5 and the complex numbers both split x&sup2;+1, with completely different roots. Does that mean one of them is "wrong" about the equation? What would it even mean for a carrier to be wrong about an equation it was never claimed to answer in the first place?</div>
+<div class="exercise"><span class="exnum">Exercise 3.1.</span> Does <code>x&sup2;+1=0</code> split in Z/7? Compute every case by hand before checking.</div>
+<div class="answer"><span class="label">Answer</span> x=0:1, x=1:2, x=2:5, x=3:10=3, x=4:17=3, x=5:26=5, x=6:37=2. None equal 0 (mod 7). It does not split in Z/7, the same way it didn't in Z/3. Splitting isn't a property of the equation alone. It depends on which carrier is asking.</div>
+<div class="exercise"><span class="exnum">Exercise 3.2.</span> A classmate says "all carrier sets can be built from just {0,1}." Find one example that supports the claim and one that defeats it.</div>
+<div class="answer"><span class="label">Answer</span> Supports: any two-option carrier relabels directly as {0,1}: a coin, a switch, a yes/no field. Defeats: Z/5 has five genuinely distinct elements with their own arithmetic; no relabeling of {0,1} alone reproduces "2*3=1 (mod 5)," because that fact depends on five slots existing, not two.</div>
+<div class="stops"><h4>What Module 3 does not cover</h4><p>Solving equations for a single unknown value, the way algebra is usually taught, versus searching a listed carrier for which elements satisfy a condition. Those read as the same activity from the outside. Module 4 shows they are different moves, and naming the difference precisely is exactly what calculus needs.</p></div>
+</div>
+
+<div class="module">
+<div class="module-kicker">Module 4</div>
+<h2>Calculus As A Ratio Of Two Channels</h2>
+<p>Every calculus course starts the same way: a quantity <code>y = f(x)</code>, and <code>x</code> is imagined to vary "on its own." You nudge it by a small amount, watch what happens to <code>y</code>, and take a limit as the nudge shrinks to nothing.</p>
+
+<p>That machinery is harder to start with than what follows in this module, not as a matter of taste but as a matter of what has to be accepted before the first computation happens. The limit definition asks a learner to accept that an infinite process of shrinking a nudge toward nothing is meaningful, before they are allowed to compute a single derivative. Rate-as-ratio asks a learner to seed a value, multiply it, and read off a ratio. Here is the comparison taped, not stated: the same three primitives, <code>+</code>, <code>*</code>, <code>/</code>, on the same number system, counted honestly on both sides.</p>
+
+<div class="chalkboard">
+<span class="label">the tape, both paths, same primitives on Q <span class="tier FORCED">FORCED</span> (test: m4_ops_to_six)</span>
+<pre>PAIR PATH -- x^2 at x=3, seed 1, via Pattern multiply
+  v_out = 3*3            (1 multiply)
+  t1    = 1*3            (1 multiply)
+  t2    = 3*1             (1 multiply)
+  r_out = t1+t2           (1 add)
+  rate  = r_out/1         (1 divide)
+  ---
+  ops = 5     value = <span class="result">6</span>
+
+
+SCHOOL PATH -- (f(3+h)-f(3))/h for f(x)=x^2, h=1/2
+  a = 3+h                (1 add)
+  b = a*a                 (1 multiply)
+  c = 3*3                 (1 multiply)
+  d = b-c                 (1 subtract)
+  e = d/h                 (1 divide)
+  ---
+  ops = 5     value = <span class="result">13/2</span>   (that is 6+h, not 6)
+
+
+checked at five different h, not just one: h = 1/2, 1/10,
+one-millionth, -1/3, 3. Every one lands on 6+h. None lands
+on 6. Five operations, same primitives, same number system,
+two different destinations.</pre>
+</div>
+
+<p>Deleting <code>h</code> from <code>6+h</code> is not one of the five operations. It is not an operation on <code>Q</code> at all. It is exactly the extra move the limit definition supplies and rate-as-ratio does not need, named here instead of left as something the reader has to take on the page's word.</p>
+
+<p>The limit definition also quietly assumes a background that nothing in the rest of this book has needed: an independent variable with a life of its own.</p>
+<h3>There is no independent variable</h3>
+<p>There is one situation. What gets called "x" and what gets called "y" are both channels read off the same reconfiguration. A rate is never a property one channel has alone. It's a ratio, read under a shared cut:</p>
+<div class="chalkboard">
+<span class="label">the object this module's V is built from</span>
+<pre>class Pattern:
+    def __init__(s, v, r): s.v, s.r = v, r
+    def __mul__(s, o):
+        return Pattern(s.v*o.v, s.r*o.v + s.v*o.r)
+
+def rate(top, bottom):
+    if bottom.r == 0:
+        raise Theta("dead isolator: bottom.r == 0")
+    return top.r / bottom.r</pre>
+</div>
+
+<p>Module 0 taught exactly two honest responses to a move that threatens to leave the carrier: refuse, or grow V on purpose. A rate with nothing to divide by is that same threat wearing calculus notation. The guard above is not decoration.</p>
+
+<div class="chalkboard">
+<span class="label">a dead isolator refuses, it does not silently divide <span class="tier FORCED">FORCED</span> (test: m4_dead_isolator_refuses)</span>
+<pre>live = Pattern(3, 1)
+dead = Pattern(3, 0)
+
+rate(live, dead)  ->  Theta: dead isolator: bottom.r == 0
+
+The machine says "I can't do that." It does not return
+a silent ZeroDivisionError, and it does not pretend an
+answer exists where none does.</pre>
+</div>
+<p>A <code>Pattern</code> is a value paired with a channel recording how that value is currently reconfiguring. Multiplying two patterns combines both channels by the ordinary product rule, not as a theorem proved by a limit but as what tracking two reconfiguring channels through a product just does.</p>
+
+<p>This is the one module in the book where the opening chapter's warning runs in reverse. <code>P / G</code> was introduced as isolation, not division, because in every earlier module dividing anything made no sense. Here it does: <code>rate(top, bottom)</code> is <code>top.r / bottom.r</code>, an honest arithmetic division. Isolating a pattern against a rate channel simply is that division. The general operator did not change. The carrier finally gave it a number to divide.</p>
+<h3>The gauge check</h3>
+<p>Seed <code>x</code> with reference rate 1 and multiply it by itself:</p>
+<div class="chalkboard">
+<span class="label">x^2 at x=3</span>
+<pre>x = Pattern(3, 1)
+y = x * x
+y.v = 9      rate(y, x) = 6     (the textbook answer: d/dx[x^2] = 2x = 6)</pre>
+</div>
+<p>Here's the claim that costs something to make. If <code>x</code> has no life of its own, relabeling how fast <code>x</code> is considered to be reconfiguring should change the raw numbers but leave the ratio untouched.</p>
+<div class="chalkboard">
+<span class="label">five different reference rates for x <span class="tier FORCED">FORCED</span> (test: m4_gauge_invariant)</span>
+<pre>gauge k     raw dx     raw dy     dy/dx
+    1          1          6          6
+    2          2         12          6
+  1/2        1/2          3          6
+   10         10         60          6
+  1/3        1/3          2          6</pre>
+</div>
+<p>Five arbitrary choices, none of them privileged, none of them "the real rate x moves at," because there isn't one. The raw numbers on both sides scale by whatever factor got picked. The ratio never moves.</p>
+<h3>The honest caveat this module owes you</h3>
+<p>A pair <code>(v, r)</code> alone doesn't fingerprint which function produced it:</p>
+<div class="chalkboard">
+<span class="label">a genuine collision <span class="tier FORCED">FORCED</span> (test: m4_collision)</span>
+<pre>x^2 at x=3, seed 1:   v=9  r=6
+3x   at x=3, seed 2:   v=9  r=6
+
+identical pair: <span class="result">True</span></pre>
+</div>
+<p>Two different functions, two different chosen seeds, and the output pair is bit-for-bit the same. Gauge invariance says the ratio doesn't depend on the seed you picked for one fixed function. This is a separate, sharper fact: without knowing which function AND which seed produced a pair, the pair by itself underdetermines both. Worth knowing before you trust a <code>(v,r)</code> pair as a complete description of anything.</p>
+
+<p>A <code>(v,r)</code> pair does not name the situation it came from. To tell two colliding situations apart, either grow <code>V</code> to carry a second channel (a jet, <code>(v,r,r2)</code>, the way <code>migrate.py</code>'s carrier catalogue does it) or keep the function's name attached to the pair as part of the record. Don't treat <code>(v,r)</code> alone as a complete object; it's a reading, not a receipt.</p>
+<h3>The chain rule, as cancellation instead of a theorem</h3>
+<p>Let <code>u = x+1</code> and <code>y = u&sup2;</code>, at <code>x=2</code> (so <code>u=3</code>). The textbook chain rule says <code>dy/dx = dy/du &middot; du/dx</code>. Here it isn't a separate rule to memorize. It's what happens when a shared channel cancels between two ratios stacked on each other.</p>
+<div class="chalkboard">
+<span class="label">chain rule as cancellation <span class="tier FORCED">FORCED</span> (test: m4_chain_cancels)</span>
+<pre>u = x + 1              at x=2: u=3
+y = u * u               at u=3: y=9
+
+dy/dx computed directly, straight through the composition: 6
+dy/du, treating u as its own seeded variable:                6
+du/dx:                                                       1
+
+dy/du * du/dx = 6 * 1 = <span class="result">6</span>
+
+matches the direct computation: True</pre>
+</div>
+<p>Nothing about this needed a separate proof technique. <code>rate(y,x)</code> and <code>rate(y,u)&middot;rate(u,x)</code> are the same ratio written two ways, with <code>u</code>'s channel appearing once in the numerator and once in the denominator of the product. It cancels because that's what a ratio does, not because a new law was invoked.</p>
+<div class="askyourself"><span class="label">Ask yourself, before reading on</span> Module 3 grew a carrier to hold a root an equation demanded. This module never grows V past pairs (v,r). So what happened to the old limit-based machinery? Is it wrong, or is it a patch for something this carrier already carries natively?</div>
+<div class="exercise"><span class="exnum">Exercise 4.1.</span> Compute <code>rate(y,x)</code> for <code>y = x*x*x</code> at <code>x=2</code>, seed 1, using the product rule twice (treat <code>x*x*x</code> as <code>(x*x)*x</code>).</div>
+<div class="answer"><span class="label">Answer</span> x=(2,1). x*x = (4, 1*2+2*1)=(4,4). (x*x)*x = (4*2, 4*2+4*1) = (8, 12). rate = 12/1 = 12, matching the textbook d/dx[x&sup3;]=3x&sup2;=3&middot;4=12.</div>
+<div class="exercise"><span class="exnum">Exercise 4.2.</span> Using the chain-rule-as-cancellation pattern, find <code>dy/dx</code> for <code>y=u&sup2;</code>, <code>u=2x</code>, at <code>x=1</code>, without collapsing it into one expression first.</div>
+<div class="answer"><span class="label">Answer</span> u=(2,2) at x=1 (since du/dx=2). y=u*u=(4, 2*2+2*2)=(4,8). dy/du=8/2=4 (matches 2u=2*2=4). du/dx=2. Product: 4*2=8. Direct check: y=(2x)^2=4x^2, dy/dx=8x=8 at x=1. Matches.</div>
+<div class="stops"><h4>What Module 4 does not cover</h4><p>What a rate costs to keep carrying, and what happens when the budget for carrying it runs out mid-computation. That's a real, tested, separate phenomenon: a rate channel can be permanently, irreversibly lost to a tight enough budget, in a way no later amount of budget restores. It's the natural next module, and it's deliberately left out of this one so gauge invariance and cancellation land clean, without a second idea competing for the same page.</p></div>
+</div>
+
+<div class="module">
+<div class="module-kicker">Closing</div>
+<h2>The Book Grades Itself</h2>
+<p>Every number in this book came from <code>workbook_verified.py</code>, in the same folder. Run it. It prints exactly this:</p>
+<div class="chalkboard">
+<span class="label">python3 workbook_verified.py</span>
+<pre>WORKBOOK VERIFIED -- running every check the book cites
+
+  [FORCED   ] m1_agree_on_v2                   PASS
+  [FORCED   ] m1_closure_min                   PASS
+  [FORCED   ] m1_lnc                           PASS
+  [FORCED   ] m1_lem                           PASS
+  [FORCED   ] m1_dn                            PASS
+  [FORCED   ] m2_closure_prod_leaks            PASS
+  [FORCED   ] m2_closure_min_holds             PASS
+  [FORCED   ] m2_lnc_fails                     PASS
+  [FORCED   ] m2_lem_fails                     PASS
+  [FORCED   ] m2_dn_survives                   PASS
+  [FORCED   ] m2_liar_v2_empty                 PASS
+  [FORCED   ] m2_liar_v3_half                  PASS
+  [FORCED   ] m3_fields_primes_only            PASS
+  [FORCED   ] m3_naturals_dont_close_sub       PASS
+  [FORCED   ] m3_roots_mod5                    PASS
+  [FORCED   ] m3_roots_mod3_empty              PASS
+  [FORCED   ] m2_lukasiewicz_closes_and_lem_holds PASS
+  [FORCED   ] m1_closure_prod                  PASS
+  [FORCED   ] m1_implies                       PASS
+  [FORCED   ] m4_gauge_invariant               PASS
+  [FORCED   ] m4_collision_exact               PASS
+  [FORCED   ] m4_chain_cancels                 PASS
+  [FORCED   ] m4_dead_isolator_refuses         PASS
+  [FORCED   ] m4_ops_to_six                    PASS
+
+24/24 checks passed
+ALL PASS</pre>
+</div>
+<p>Twenty-four checks, all FORCED, all by direct enumeration or direct construction. That's not a boast. It's a limit worth stating plainly. FORCED means "checked completely on the carrier as stated." It does not mean "true of every possible carrier," and this book never claims that. Module 2's laws are FORCED on {0,&frac12;,1} specifically; a different three-value carrier could force different laws, and nothing here says otherwise. Module 3's roots are FORCED in Z/5 and Z/3 specifically; other primes weren't exhaustively covered on this page, though the code that checks them is sitting right there for you to point at any modulus you like. The label always means what it says about the carrier it was tested on, and no further.</p>
+<blockquote class="pull">Every formal system in this book is a choice: what values to allow, how to combine them, what to do when a move threatens to leave the carrier. Change one choice and a different set of consequences becomes forced. The discipline is making the choice on purpose, checking what it forces, and naming what it doesn't. Nothing here holds special status: not the load rules, not the tier labels, not this book. A page that fails a test loses to the test.</blockquote>
+<h3>Where this workbook stops, and what's next</h3>
+<p>This volume ends at the chain rule. Deliberately left for the next one: what a rate costs to keep carrying, forced reification under a tight budget, the fundamental theorem of calculus as telescoping cancellation rather than a limit of Riemann sums, and the return to Module 0's vending machine with real mathematical content finally loaded into its ledger.</p>
+<p>You now have three words for a method you already knew how to run before this book gave it a name: <code>V</code>, <code>G</code>, <code>&theta;</code>. Every formal system from here on is a choice of what goes in those three slots. Go find one worth building.</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,370 @@
+[
+ {
+  "carrier": "DAO_NAMING",
+  "claim": "under generic motion the only invariant naming is trivial; degenerate motion adm",
+  "check": "ddj1_no_invariant_naming",
+  "tier": "FORCED",
+  "sha_prev": "GENESIS",
+  "sha": "32512f9437e99d26"
+ },
+ {
+  "carrier": "DAO_NAMING",
+  "claim": "any reading of \u9053 as a static nameable object \u2014 the text's own first sentence pri",
+  "cite": "DDJ 1; the check exhibits the mechanism",
+  "tier": "PRESUMED",
+  "sha_prev": "32512f9437e99d26",
+  "sha": "54d5912b21df402d"
+ },
+ {
+  "carrier": "DAO_NAMING",
+  "claim": "textual variants (Guodian, Mawangdui \u6046 for \u5e38) do not change the invariance readi",
+  "cite": "Mawangdui A/B read \u6046\u9053; PRESUMED \u2014 philology, not enumeration",
+  "tier": "PRESUMED",
+  "sha_prev": "54d5912b21df402d",
+  "sha": "952f12720ebd4b3c"
+ },
+ {
+  "carrier": "COARISING",
+  "claim": "for ALL 62 nontrivial cuts of C6, boundary(S) = boundary(complement), identicall",
+  "check": "ddj2_copaired_minting",
+  "tier": "FORCED",
+  "sha_prev": "952f12720ebd4b3c",
+  "sha": "aad7e56d63eee882"
+ },
+ {
+  "carrier": "COARISING",
+  "claim": "the idea of minting \u7f8e first and \u60e1 later \u2014 the temporal reading \u65af\u2026\u5df2 explicitly de",
+  "cite": "DDJ 2, the perfective \u5df2",
+  "tier": "PRESUMED",
+  "sha_prev": "aad7e56d63eee882",
+  "sha": "12fce269aa709d5a"
+ },
+ {
+  "carrier": "WU_FUNCTION",
+  "claim": "hub-circle b1=1; hollow-vessel b2=1; the filled disk kills b1 \u2014 computed over GF",
+  "check": "ddj11_use_lives_in_holes",
+  "tier": "FORCED",
+  "sha_prev": "12fce269aa709d5a",
+  "sha": "34459bf9125575c1"
+ },
+ {
+  "carrier": "WU_FUNCTION",
+  "claim": "\u7121 as privation-with-no-structure: holes are countable, locatable, load-bearing",
+  "cite": "the computation above is the refutation",
+  "tier": "PRESUMED",
+  "sha_prev": "34459bf9125575c1",
+  "sha": "e3ce82491fe0ab03"
+ },
+ {
+  "carrier": "FAN_REVERSAL",
+  "claim": "exact discrete oscillator: at all 6 yang extrema in 400 steps, the turn happens ",
+  "check": "ddj40_reversal_at_extremes",
+  "tier": "FORCED",
+  "sha_prev": "e3ce82491fe0ab03",
+  "sha": "e8fcb8ac520ed13f"
+ },
+ {
+  "carrier": "FAN_REVERSAL",
+  "claim": "monotone readings of fortune (pure growth or pure decline) \u2014 the conserved cycle",
+  "cite": "DDJ 40 with \u7269\u6975\u5fc5\u53cd (the received idiom)",
+  "tier": "PRESUMED",
+  "sha_prev": "e8fcb8ac520ed13f",
+  "sha": "86ed621bf26b2a03"
+ },
+ {
+  "carrier": "SHENG_GENERATION",
+  "claim": "free blending over a pair yields Catalan growth 1,1,2,5,14,42,132; the \u7e6b\u8fad ladder",
+  "check": "ddj42_three_births_myriad",
+  "tier": "FORCED",
+  "sha_prev": "86ed621bf26b2a03",
+  "sha": "cd2d6e05cc23a5e2"
+ },
+ {
+  "carrier": "SHENG_GENERATION",
+  "claim": "finite ontologies: with a pair and a combinator the inventory is already infinit",
+  "cite": "the enumeration is the demonstration",
+  "tier": "PRESUMED",
+  "sha_prev": "cd2d6e05cc23a5e2",
+  "sha": "934707142c744fcf"
+ },
+ {
+  "carrier": "WUWEI",
+  "claim": "measured: with-grain forcing yields >40x amplitude of against-grain at equal for",
+  "check": "wuwei_with_grain_control",
+  "tier": "EMPIRICAL",
+  "sha_prev": "934707142c744fcf",
+  "sha": "044c20c78523d98a"
+ },
+ {
+  "carrier": "WUWEI",
+  "claim": "\u7121\u70ba as inaction \u2014 the text says \u70ba (act) \u7121\u70ba: the verb is retained",
+  "cite": "DDJ 3 \u70ba\u7121\u70ba; grammar",
+  "tier": "PRESUMED",
+  "sha_prev": "044c20c78523d98a",
+  "sha": "78a40a1c42ad725b"
+ },
+ {
+  "carrier": "DAOSHU_PIVOT",
+  "claim": "rings n=5,8,12: the hub is the unique common fixed point and uniformly adjacent ",
+  "check": "zhuangzi_pivot_center",
+  "tier": "FORCED",
+  "sha_prev": "78a40a1c42ad725b",
+  "sha": "7b5606af1f6f5708"
+ },
+ {
+  "carrier": "DAOSHU_PIVOT",
+  "claim": "the pivot as one more position among the disputants \u2014 \u5360 a rim point and \u61c9\u7121\u7aae is l",
+  "cite": "\u9f4a\u7269\u8ad6, the \u5076/\u6a1e contrast",
+  "tier": "PRESUMED",
+  "sha_prev": "7b5606af1f6f5708",
+  "sha": "fd71cacc273d6e97"
+ },
+ {
+  "carrier": "MONKEYS",
+  "claim": "the multiset invariant (sum exactly 7) and the sequence preference gap exactly (",
+  "check": "zhuangzi_monkeys_discounting",
+  "tier": "FORCED",
+  "sha_prev": "fd71cacc273d6e97",
+  "sha": "54bfa484396608bd"
+ },
+ {
+  "carrier": "MONKEYS",
+  "claim": "preference invariance under reordering \u2014 false for any d<1, which is the joke",
+  "cite": "the algebra above",
+  "tier": "PRESUMED",
+  "sha_prev": "54bfa484396608bd",
+  "sha": "c6bfe68047fb0a2e"
+ },
+ {
+  "carrier": "YIJING",
+  "claim": "\u932f/\u7d9c Klein four-group; 8 self-inverted hexagrams; doubling ladder 2,4,8",
+  "check": "yijing_cuo_zong_klein",
+  "tier": "FORCED",
+  "sha_prev": "c6bfe68047fb0a2e",
+  "sha": "5c2926585f585812"
+ },
+ {
+  "carrier": "YIJING",
+  "claim": "the \u975e\u8986\u5373\u8b8a pairing law holds for all 32 consecutive pairs of the received King Wen",
+  "check": "yijing_kingwen_pairing",
+  "tier": "FORCED",
+  "sha_prev": "5c2926585f585812",
+  "sha": "d751393c3406e896"
+ },
+ {
+  "carrier": "YIJING",
+  "claim": "the sequence as random or purely numerological \u2014 the pairing law is exact",
+  "cite": "received text, \u5366\u5e8f; the check is the demonstration",
+  "tier": "PRESUMED",
+  "sha_prev": "d751393c3406e896",
+  "sha": "28e12ebaa7a95306"
+ },
+ {
+  "carrier": "YIJING",
+  "claim": "explanations of the ORDER of the 32 pairs themselves",
+  "cite": "open in sinology; PRESUMED \u2014 not claimed here",
+  "tier": "PRESUMED",
+  "sha_prev": "28e12ebaa7a95306",
+  "sha": "cd08835551a08be8"
+ },
+ {
+  "carrier": "WUXING",
+  "claim": "\u524b = \u751f\u00b2 at all five phases; both are full 5-cycles",
+  "check": "wuxing_ke_equals_sheng_squared",
+  "tier": "FORCED",
+  "sha_prev": "cd08835551a08be8",
+  "sha": "d32cfd9f5b4723fd"
+ },
+ {
+  "carrier": "WUXING",
+  "claim": "element-substance readings: the structure is pure cyclic order, indifferent to t",
+  "cite": "the Z5 isomorphism is the argument",
+  "tier": "PRESUMED",
+  "sha_prev": "d32cfd9f5b4723fd",
+  "sha": "867ecc47f1e1fbb5"
+ },
+ {
+  "carrier": "WHITE_HORSE",
+  "claim": "pair-level non-identity and extension-level subsumption verified together; the s",
+  "check": "gongsun_white_horse",
+  "tier": "FORCED",
+  "sha_prev": "867ecc47f1e1fbb5",
+  "sha": "fe97d473562becd5"
+ },
+ {
+  "carrier": "WHITE_HORSE",
+  "claim": "single-level readings (pure sophistry OR pure profundity): the text needs both l",
+  "cite": "\u767d\u99ac\u8ad6; A.C. Graham's mereological reading PRESUMED as one furt",
+  "tier": "PRESUMED",
+  "sha_prev": "fe97d473562becd5",
+  "sha": "b89ba8f8bbdcbb09"
+ },
+ {
+  "carrier": "MOHIST_BIAN",
+  "claim": "LEM on the fixed domain AND the indexical clash after rider-stripping, in one en",
+  "check": "bian_lem_vs_indexical",
+  "tier": "FORCED",
+  "sha_prev": "b89ba8f8bbdcbb09",
+  "sha": "0ca9ba9e3c06a32a"
+ },
+ {
+  "carrier": "MOHIST_BIAN",
+  "claim": "reading the two schools as flatly contradictory: they diverge on whether the con",
+  "cite": "\u9f4a\u7269\u8ad6 \u662f\u4ea6\u5f7c\u4e5f vs \u58a8\u7d93 \u7576\u8005\u52dd\u4e5f",
+  "tier": "PRESUMED",
+  "sha_prev": "0ca9ba9e3c06a32a",
+  "sha": "b72a19076e2f0b17"
+ },
+ {
+  "carrier": "CATUSKOTI",
+  "claim": "the four ko\u1e6dis = the four subsets of {P, \u00acP}: pairwise distinct, jointly exhaust",
+  "check": "catuskoti_four_corners_partition",
+  "tier": "FORCED",
+  "sha_prev": "b72a19076e2f0b17",
+  "sha": "c4b519ec98b939ee"
+ },
+ {
+  "carrier": "CATUSKOTI",
+  "claim": "the catu\u1e63ko\u1e6di as a fifth truth-value or as licensed contradiction: the positive ",
+  "cite": "MMK 18.8; the enumeration",
+  "tier": "PRESUMED",
+  "sha_prev": "c4b519ec98b939ee",
+  "sha": "763e12edd57b4d42"
+ },
+ {
+  "carrier": "PRASAJYA_NEG",
+  "claim": "fourfold rejection: UNSAT under paryud\u0101sa, SAT with unique model WITHDRAWN under",
+  "check": "catuskoti_negative_prasajya",
+  "tier": "FORCED",
+  "sha_prev": "763e12edd57b4d42",
+  "sha": "e166f40a61f5a3f3"
+ },
+ {
+  "carrier": "PRASAJYA_NEG",
+  "claim": "'N\u0101g\u0101rjuna asserts a contradiction' \u2014 under the tradition's own negation-reading",
+  "cite": "Candrak\u012brti, Prasannapad\u0101 on MMK 1.1 (prasajya reading); PRE",
+  "tier": "PRESUMED",
+  "sha_prev": "e166f40a61f5a3f3",
+  "sha": "5744e28da82abff2"
+ },
+ {
+  "carrier": "SUNYATA",
+  "claim": "C6 vertex-transitive (one orbit); P4 orbits = relational roles; deletion changes",
+  "check": "sunyata_relational_identity",
+  "tier": "FORCED",
+  "sha_prev": "5744e28da82abff2",
+  "sha": "33c43ae8ac5ad72b"
+ },
+ {
+  "carrier": "SUNYATA",
+  "claim": "nihilist readings: the relational structure is fully real; what is absent is onl",
+  "cite": "MMK 24.18's equation chain is the refutation",
+  "tier": "PRESUMED",
+  "sha_prev": "33c43ae8ac5ad72b",
+  "sha": "b5e193586097e14f"
+ },
+ {
+  "carrier": "SVABHAVA",
+  "claim": "caused \u2227 intrinsic \u21d2 constant: 2 trivial survivors of 16, zero informative ones",
+  "check": "svabhava_caused_is_contradictory",
+  "tier": "FORCED",
+  "sha_prev": "b5e193586097e14f",
+  "sha": "1c3b34b2c124fbc2"
+ },
+ {
+  "carrier": "SVABHAVA",
+  "claim": "'truth' as an intrinsic property of detached tokens \u2014 the presumption the whole ",
+  "cite": "MMK 15.10: \u015b\u0101\u015bvata-gr\u0101ha vs uccheda-dar\u015bana \u2014 the two reific",
+  "tier": "PRESUMED",
+  "sha_prev": "1c3b34b2c124fbc2",
+  "sha": "2ba28a3a69341a58"
+ },
+ {
+  "carrier": "TWO_TRUTHS",
+  "claim": "orbit profile invariant across relabelings; the quotient computed only FROM a la",
+  "check": "two_truths_quotient",
+  "tier": "FORCED",
+  "sha_prev": "2ba28a3a69341a58",
+  "sha": "ac438429ded273ff"
+ },
+ {
+  "carrier": "TWO_TRUTHS",
+  "claim": "two-worlds readings: one domain, two regimes; the 'ultimate' adds no second inve",
+  "cite": "MMK 24.8-10; the model",
+  "tier": "PRESUMED",
+  "sha_prev": "ac438429ded273ff",
+  "sha": "04627f88d5d62817"
+ },
+ {
+  "carrier": "TRAIRUPYA",
+  "claim": "the nine positions decided by the three marks: valid exactly {2,8}, viruddha exa",
+  "check": "hetucakra_nine_positions",
+  "tier": "FORCED",
+  "sha_prev": "04627f88d5d62817",
+  "sha": "4d82b53297ff97f1"
+ },
+ {
+  "carrier": "TRAIRUPYA",
+  "claim": "schema-only accounts of inference: mark 3 is about the sign's TRIGGER semantics,",
+  "cite": "Hetucakra\u1e0damaru; the modus POST4 finding is the same distinc",
+  "tier": "PRESUMED",
+  "sha_prev": "4d82b53297ff97f1",
+  "sha": "e76ff1d1f98dfcd7"
+ },
+ {
+  "carrier": "SAPTABHANGI",
+  "claim": "the seven bha\u1e45gas = the 7 nonempty mode-subsets, all realizable on the sva/para ",
+  "check": "saptabhangi_seven_exact",
+  "tier": "FORCED",
+  "sha_prev": "e76ff1d1f98dfcd7",
+  "sha": "234aef0906e60725"
+ },
+ {
+  "carrier": "SAPTABHANGI",
+  "claim": "probabilistic readings of sy\u0101t: nothing in the model is graded \u2014 the index is a ",
+  "cite": "katha\u00f1cit gloss; the model",
+  "tier": "PRESUMED",
+  "sha_prev": "234aef0906e60725",
+  "sha": "8b4c9e72e8a0caa4"
+ },
+ {
+  "carrier": "AVAKTAVYA",
+  "claim": "bha\u1e45ga 3 \u2260 bha\u1e45ga 4 with identical extensional content; no injection of 7 into 4",
+  "check": "saptabhangi_successive_vs_simultaneous",
+  "tier": "FORCED",
+  "sha_prev": "8b4c9e72e8a0caa4",
+  "sha": "62d4e3b12fc53b5d"
+ },
+ {
+  "carrier": "AVAKTAVYA",
+  "claim": "the identification saptabha\u1e45g\u012b = FOUR (or any 4-valued logic): it provably loses",
+  "cite": "pigeonhole + the mode analysis",
+  "tier": "PRESUMED",
+  "sha_prev": "62d4e3b12fc53b5d",
+  "sha": "ec89ddb1de37c79c"
+ },
+ {
+  "carrier": "SYAT_RIDER",
+  "claim": "unindexed pair explodes; indexed pair has no clash; fusion refused on the non-co",
+  "check": "syat_rider_blocks_explosion",
+  "tier": "FORCED",
+  "sha_prev": "ec89ddb1de37c79c",
+  "sha": "14b07e8f809bd8d6"
+ },
+ {
+  "carrier": "SYAT_RIDER",
+  "claim": "paraconsistency-via-glut readings of the Jains: the mechanism is parameterizatio",
+  "cite": "the model separates them cleanly",
+  "tier": "PRESUMED",
+  "sha_prev": "14b07e8f809bd8d6",
+  "sha": "8ac57a544d6e1db5"
+ },
+ {
+  "verdict": "PASS/STIPULATED (sy\u0101t)",
+  "checks": 22,
+  "claims": 45,
+  "paid": 22,
+  "sha_prev": "8ac57a544d6e1db5",
+  "sha": "ec7c61369de82e66"
+ }
+]

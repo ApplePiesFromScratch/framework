@@ -1,0 +1,906 @@
+[
+ {
+  "carrier": "CL2",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "GENESIS",
+  "sha": "fdbca098879d493b"
+ },
+ {
+  "carrier": "L3",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "fdbca098879d493b",
+  "sha": "e38313067e38864e"
+ },
+ {
+  "carrier": "K3",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "e38313067e38864e",
+  "sha": "2071f5a9567055e6"
+ },
+ {
+  "carrier": "WK3",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "2071f5a9567055e6",
+  "sha": "548be68c5511a934"
+ },
+ {
+  "carrier": "B3",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "548be68c5511a934",
+  "sha": "f515834a7031fe20"
+ },
+ {
+  "carrier": "LP",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "f515834a7031fe20",
+  "sha": "5a6ec185edfdc4d9"
+ },
+ {
+  "carrier": "FUZZY_PROD",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "5a6ec185edfdc4d9",
+  "sha": "6f3ed6956304e798"
+ },
+ {
+  "carrier": "FUZZY_LUK",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "6f3ed6956304e798",
+  "sha": "fbc928113aafa96e"
+ },
+ {
+  "carrier": "FUZZY_GODEL",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "fbc928113aafa96e",
+  "sha": "caba5b8c6e9fabcd"
+ },
+ {
+  "carrier": "INT",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "caba5b8c6e9fabcd",
+  "sha": "ee0264212a4de16c"
+ },
+ {
+  "carrier": "LINEAR",
+  "claims": 2,
+  "paid": 0,
+  "failed": 0,
+  "sha_prev": "ee0264212a4de16c",
+  "sha": "06561736c0acd8b7"
+ },
+ {
+  "carrier": "RELEVANCE",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "06561736c0acd8b7",
+  "sha": "55da00b4415f4a75"
+ },
+ {
+  "carrier": "DUAL_INT",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "55da00b4415f4a75",
+  "sha": "f669dc8da7f8ef00"
+ },
+ {
+  "carrier": "SUBSTRUCT",
+  "claims": 1,
+  "paid": 0,
+  "failed": 0,
+  "sha_prev": "f669dc8da7f8ef00",
+  "sha": "03b9d88c90edb856"
+ },
+ {
+  "carrier": "MODAL_K",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "03b9d88c90edb856",
+  "sha": "c04b917d725e2bb5"
+ },
+ {
+  "carrier": "MODAL_T",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "c04b917d725e2bb5",
+  "sha": "f2560520c8e684ae"
+ },
+ {
+  "carrier": "MODAL_S4",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "f2560520c8e684ae",
+  "sha": "caaeaf143b286a78"
+ },
+ {
+  "carrier": "MODAL_S5",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "caaeaf143b286a78",
+  "sha": "0827957819b25a70"
+ },
+ {
+  "carrier": "MODAL_GL",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "0827957819b25a70",
+  "sha": "e8915f0fdeb7718e"
+ },
+ {
+  "carrier": "EPISTEMIC",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "e8915f0fdeb7718e",
+  "sha": "4b1b4d97d1cf07e5"
+ },
+ {
+  "carrier": "TEMPORAL",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "4b1b4d97d1cf07e5",
+  "sha": "7858d000494fef2f"
+ },
+ {
+  "carrier": "DEONTIC",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "7858d000494fef2f",
+  "sha": "972ee53a06a8dd20"
+ },
+ {
+  "carrier": "POST_N",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "972ee53a06a8dd20",
+  "sha": "9ee1ed61727463f6"
+ },
+ {
+  "carrier": "BELNAP",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "9ee1ed61727463f6",
+  "sha": "411c7fc914f33d7c"
+ },
+ {
+  "carrier": "MV_ALG",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "411c7fc914f33d7c",
+  "sha": "7786e447c6753d47"
+ },
+ {
+  "carrier": "EFFECT",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "7786e447c6753d47",
+  "sha": "f673b070340647bd"
+ },
+ {
+  "carrier": "HEYTING",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "f673b070340647bd",
+  "sha": "1a561a773c687770"
+ },
+ {
+  "carrier": "BL",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "1a561a773c687770",
+  "sha": "55192cf4f920c3f3"
+ },
+ {
+  "carrier": "ZF",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "55192cf4f920c3f3",
+  "sha": "d709239c5358c687"
+ },
+ {
+  "carrier": "NF",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "d709239c5358c687",
+  "sha": "470e256e2a3c83f3"
+ },
+ {
+  "carrier": "STT",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "470e256e2a3c83f3",
+  "sha": "742b7903cdc7923f"
+ },
+ {
+  "carrier": "MLTT",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "742b7903cdc7923f",
+  "sha": "cb3ee36b1122b5dd"
+ },
+ {
+  "carrier": "TOPOS",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "cb3ee36b1122b5dd",
+  "sha": "b2e03aa20694fd61"
+ },
+ {
+  "carrier": "ORDINALS",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "b2e03aa20694fd61",
+  "sha": "99a3bb6c205e2926"
+ },
+ {
+  "carrier": "DUAL_NUM",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "99a3bb6c205e2926",
+  "sha": "3da91215c38fcc9a"
+ },
+ {
+  "carrier": "COMPLEX",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "3da91215c38fcc9a",
+  "sha": "de7b39137e298612"
+ },
+ {
+  "carrier": "PADIC",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "de7b39137e298612",
+  "sha": "54385e691d9bac23"
+ },
+ {
+  "carrier": "TROPICAL",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "54385e691d9bac23",
+  "sha": "23d3084303996490"
+ },
+ {
+  "carrier": "QUANTUM",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "23d3084303996490",
+  "sha": "68d518755c01ded5"
+ },
+ {
+  "carrier": "SHANNON",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "68d518755c01ded5",
+  "sha": "ea018a5686418aaf"
+ },
+ {
+  "carrier": "STATMECH",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "ea018a5686418aaf",
+  "sha": "6466a4593e652f06"
+ },
+ {
+  "carrier": "FISHER",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "6466a4593e652f06",
+  "sha": "437cc321acffce76"
+ },
+ {
+  "carrier": "CATEGORY",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "437cc321acffce76",
+  "sha": "e93ff2094da58bc4"
+ },
+ {
+  "carrier": "GALOIS",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "e93ff2094da58bc4",
+  "sha": "249ff21989e3bdb0"
+ },
+ {
+  "carrier": "LEBESGUE",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "249ff21989e3bdb0",
+  "sha": "419f5760809ac3cb"
+ },
+ {
+  "carrier": "ITO",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "419f5760809ac3cb",
+  "sha": "15ecd923dc4509cd"
+ },
+ {
+  "carrier": "EXTERIOR",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "15ecd923dc4509cd",
+  "sha": "547f90e65353f332"
+ },
+ {
+  "carrier": "LIE",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "547f90e65353f332",
+  "sha": "d7fbf6499a7c5ec4"
+ },
+ {
+  "carrier": "HOMOLOGY",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "d7fbf6499a7c5ec4",
+  "sha": "2253ad3afba87114"
+ },
+ {
+  "carrier": "CONVEX",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "2253ad3afba87114",
+  "sha": "df6757ed0aaa301d"
+ },
+ {
+  "carrier": "SYMPLECTIC",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "df6757ed0aaa301d",
+  "sha": "ed56780047160843"
+ },
+ {
+  "carrier": "SURREAL",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "ed56780047160843",
+  "sha": "43ff0d827ff08074"
+ },
+ {
+  "carrier": "KLEENE",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "43ff0d827ff08074",
+  "sha": "d73d4ab2da4c7015"
+ },
+ {
+  "carrier": "HOARE",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "d73d4ab2da4c7015",
+  "sha": "674ccd916a8b460c"
+ },
+ {
+  "carrier": "SEPARATION",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "674ccd916a8b460c",
+  "sha": "814b0569dedbb273"
+ },
+ {
+  "carrier": "LAMBDA",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "814b0569dedbb273",
+  "sha": "d09317ef6e4dc8da"
+ },
+ {
+  "carrier": "DOMAIN",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "d09317ef6e4dc8da",
+  "sha": "e323f8301870e2c1"
+ },
+ {
+  "carrier": "ABSINT",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "e323f8301870e2c1",
+  "sha": "cd535b483590b8bd"
+ },
+ {
+  "carrier": "PROCESS",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "cd535b483590b8bd",
+  "sha": "4f93ce46cd61156b"
+ },
+ {
+  "carrier": "COMPUTABILITY",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "4f93ce46cd61156b",
+  "sha": "c13f1f2a06e6f4db"
+ },
+ {
+  "carrier": "COMPLEXITY",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "c13f1f2a06e6f4db",
+  "sha": "351dab452b9f9b34"
+ },
+ {
+  "carrier": "MODEL_THEORY",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "351dab452b9f9b34",
+  "sha": "7d799fda3ba084fe"
+ },
+ {
+  "carrier": "MONADS",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "7d799fda3ba084fe",
+  "sha": "e3abf2e074466eb7"
+ },
+ {
+  "carrier": "PETRI",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "e3abf2e074466eb7",
+  "sha": "386cec1708e587f8"
+ },
+ {
+  "carrier": "LIVING_MAP",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "386cec1708e587f8",
+  "sha": "9ab9c82377baf212"
+ },
+ {
+  "carrier": "DRAS_SCALE",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "9ab9c82377baf212",
+  "sha": "89169026102e0a70"
+ },
+ {
+  "carrier": "THERMO",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "89169026102e0a70",
+  "sha": "9c303b91a637bbed"
+ },
+ {
+  "carrier": "GR",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "9c303b91a637bbed",
+  "sha": "65e4ade1104379c7"
+ },
+ {
+  "carrier": "QFT",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "65e4ade1104379c7",
+  "sha": "e0ffb1ce4d787018"
+ },
+ {
+  "carrier": "KOLMOGOROV",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "e0ffb1ce4d787018",
+  "sha": "6d3733126750713b"
+ },
+ {
+  "carrier": "BAYES",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "6d3733126750713b",
+  "sha": "265060c749ef7017"
+ },
+ {
+  "carrier": "DEMPSTER_SHAFER",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "265060c749ef7017",
+  "sha": "b61e356698e0cf2e"
+ },
+ {
+  "carrier": "POSSIBILITY",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "b61e356698e0cf2e",
+  "sha": "d5eded4e991d0069"
+ },
+ {
+  "carrier": "IMPRECISE",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "d5eded4e991d0069",
+  "sha": "a93f53646383eb01"
+ },
+ {
+  "carrier": "BOUNDARY_LAW",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "a93f53646383eb01",
+  "sha": "6bfc32dfcf702bf8"
+ },
+ {
+  "carrier": "COPENHAGEN",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "6bfc32dfcf702bf8",
+  "sha": "094592ddac7e5910"
+ },
+ {
+  "carrier": "MWI",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "094592ddac7e5910",
+  "sha": "2d75427a8aaf7e69"
+ },
+ {
+  "carrier": "BOHM",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "2d75427a8aaf7e69",
+  "sha": "016289d7ed1bced4"
+ },
+ {
+  "carrier": "HISTORIES",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "016289d7ed1bced4",
+  "sha": "8abce54435409486"
+ },
+ {
+  "carrier": "GRW",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "8abce54435409486",
+  "sha": "d8cb10d542025372"
+ },
+ {
+  "carrier": "RELATIONAL",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "d8cb10d542025372",
+  "sha": "096547ff55ba6105"
+ },
+ {
+  "carrier": "PROC_PAIR",
+  "claims": 4,
+  "paid": 4,
+  "failed": 0,
+  "sha_prev": "096547ff55ba6105",
+  "sha": "9703bdcb0798a395"
+ },
+ {
+  "carrier": "ORIGIN_WRAP",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "9703bdcb0798a395",
+  "sha": "fcd0be04ac86e8e7"
+ },
+ {
+  "carrier": "MODUS_MP",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "fcd0be04ac86e8e7",
+  "sha": "1fcd07921fe8db42"
+ },
+ {
+  "carrier": "MODAL_ATLAS",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "1fcd07921fe8db42",
+  "sha": "1aa1b7060e593e96"
+ },
+ {
+  "carrier": "MECH_TRAVELER",
+  "claims": 3,
+  "paid": 3,
+  "failed": 0,
+  "sha_prev": "1aa1b7060e593e96",
+  "sha": "d10966667c7fa9ac"
+ },
+ {
+  "carrier": "EQ_SCALE",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "d10966667c7fa9ac",
+  "sha": "41f825f751b7ba8b"
+ },
+ {
+  "carrier": "ZN_FIELD",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "41f825f751b7ba8b",
+  "sha": "954fb13a2dc2cfc2"
+ },
+ {
+  "carrier": "S3_NONAB",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "954fb13a2dc2cfc2",
+  "sha": "0d92f2c6316f965e"
+ },
+ {
+  "carrier": "OP_PROGRAMS",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "0d92f2c6316f965e",
+  "sha": "9dbc51d9ac90c724"
+ },
+ {
+  "carrier": "DAO_NAMING",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "9dbc51d9ac90c724",
+  "sha": "6d383298d494b0df"
+ },
+ {
+  "carrier": "COARISING",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "6d383298d494b0df",
+  "sha": "397396b94c90bd6c"
+ },
+ {
+  "carrier": "WU_FUNCTION",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "397396b94c90bd6c",
+  "sha": "2e83aa2758ef3d14"
+ },
+ {
+  "carrier": "FAN_REVERSAL",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "2e83aa2758ef3d14",
+  "sha": "857e22567ac1d6fb"
+ },
+ {
+  "carrier": "SHENG_GENERATION",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "857e22567ac1d6fb",
+  "sha": "838133af1e9c8c91"
+ },
+ {
+  "carrier": "WUWEI",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "838133af1e9c8c91",
+  "sha": "b05d380817fedf81"
+ },
+ {
+  "carrier": "DAOSHU_PIVOT",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "b05d380817fedf81",
+  "sha": "28763ca1f0ac55a9"
+ },
+ {
+  "carrier": "MONKEYS",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "28763ca1f0ac55a9",
+  "sha": "71a0fc3294985667"
+ },
+ {
+  "carrier": "YIJING",
+  "claims": 2,
+  "paid": 2,
+  "failed": 0,
+  "sha_prev": "71a0fc3294985667",
+  "sha": "7b09e4a27d45b77c"
+ },
+ {
+  "carrier": "WUXING",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "7b09e4a27d45b77c",
+  "sha": "d2149560c31a1ce8"
+ },
+ {
+  "carrier": "WHITE_HORSE",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "d2149560c31a1ce8",
+  "sha": "f387b00869d728db"
+ },
+ {
+  "carrier": "MOHIST_BIAN",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "f387b00869d728db",
+  "sha": "36cfc0d2167229f7"
+ },
+ {
+  "carrier": "CATUSKOTI",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "36cfc0d2167229f7",
+  "sha": "43598010fc458034"
+ },
+ {
+  "carrier": "PRASAJYA_NEG",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "43598010fc458034",
+  "sha": "135f111d2d61b3cd"
+ },
+ {
+  "carrier": "SUNYATA",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "135f111d2d61b3cd",
+  "sha": "e0fedc6ded4b2329"
+ },
+ {
+  "carrier": "SVABHAVA",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "e0fedc6ded4b2329",
+  "sha": "c905899e2a930ebf"
+ },
+ {
+  "carrier": "TWO_TRUTHS",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "c905899e2a930ebf",
+  "sha": "b4d129e4693cbf87"
+ },
+ {
+  "carrier": "TRAIRUPYA",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "b4d129e4693cbf87",
+  "sha": "9a1e3c0d9d00b76e"
+ },
+ {
+  "carrier": "SAPTABHANGI",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "9a1e3c0d9d00b76e",
+  "sha": "af900a4835c5c940"
+ },
+ {
+  "carrier": "AVAKTAVYA",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "af900a4835c5c940",
+  "sha": "617110c530f397af"
+ },
+ {
+  "carrier": "SYAT_RIDER",
+  "claims": 1,
+  "paid": 1,
+  "failed": 0,
+  "sha_prev": "617110c530f397af",
+  "sha": "9b44118553a528e2"
+ },
+ {
+  "carriers": 111,
+  "mode": "LIVE",
+  "claims": 155,
+  "paid": 152,
+  "paid_fraction": 98.1,
+  "executable_checks_run": 155,
+  "verdict": "PASS/STIPULATED",
+  "non_claims": [
+   "NOT claimed: that PRESUMED entries are false or even doubtful \u2014 only that this library did not re-derive them, and prices itself accordingly.",
+   "NOT claimed: that a carrier's insight prose is itself verified \u2014 the checks decide the Forces/Breaks tables; the prose is commentary.",
+   "NOT claimed: completeness \u2014 111 carriers is a library, not the space of all formal systems."
+  ],
+  "sha_prev": "9b44118553a528e2",
+  "sha": "a172460aefaf5334"
+ }
+]

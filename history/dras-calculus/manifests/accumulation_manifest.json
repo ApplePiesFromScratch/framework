@@ -1,0 +1,53 @@
+{
+  "chain": [
+    "0d9d95701386b373",
+    "b671a4ecb7b9244c"
+  ],
+  "claims": [
+    {
+      "claim": "THE FUNDAMENTAL THEOREM IS TELESCOPING: accumulated reconfiguration equals net reconfiguration, EXACTLY, with no limit taken \u2014 including on ragged non-monotone cuts where the spacing varies arbitrarily",
+      "cut": "g: ordered distinct tuples from [-3,3]; p: tuples from [-2,2]; lengths (2, 3, 4)",
+      "discharged": 552300,
+      "falsifier": "exhibit a cut in scope where accumulated differs from net",
+      "held": true,
+      "scope": 552300,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "MAGNITUDE IS PATH-INDEPENDENT AND CARRIED LOAD IS NOT: five paths between the same endpoints share one net change and span 3 distinct carried loads. A calculus with only the magnitude channel treats these as the same object",
+      "cut": "five named paths, 0 to 10",
+      "discharged": 5,
+      "falsifier": "exhibit two same-endpoint paths with equal carried load and different total variation",
+      "held": true,
+      "scope": 5,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "VENTED LOAD EQUALS TWICE THE EXCESS TRAVEL: load returns to the field only where the path reverses, and a monotone path vents nothing",
+      "cut": "five named paths",
+      "discharged": 5,
+      "falsifier": "exhibit a path where vented load differs from the formula",
+      "held": true,
+      "scope": 5,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "THE LEAST-LOAD PATH IS EXACTLY THE NON-REVERSING ONE: over every path in the declared space, the minimum carried load for each net class is attained by precisely the paths that never reverse",
+      "cut": "steps in [-4,4], length 1..5",
+      "discharged": 66429,
+      "falsifier": "exhibit a reversing path whose carried load is minimal for its net class",
+      "held": true,
+      "scope": 66429,
+      "tier": "FORCED-on-cut"
+    }
+  ],
+  "claims_without_falsifier": 0,
+  "nonclaims": [
+    "NOT claimed: that the state-function and path-function split is discovered here. Thermodynamics found it. Reaching it from a different direction is confirmation.",
+    "NOT claimed: that these results hold past their declared scopes. Lifting requires induction over path length, which is a schema and is UNPAID.",
+    "NOT claimed: that standard calculus is wrong to say an integral is path-independent. It is right about the magnitude channel and silent about the cost channel."
+  ],
+  "source_sha256_16": "28094afd56ade351",
+  "suite": "ACCUMULATION \u2014 telescoping, and the cost channel",
+  "verdict": "FORCED-on-cut"
+}

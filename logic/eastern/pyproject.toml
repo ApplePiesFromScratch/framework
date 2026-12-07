@@ -1,0 +1,10 @@
+[project]
+name = "eastern-carriers"
+version = "1.0.0"
+description = "The Eastern Carrier Library: Daoist, Yijing, Names-School, Madhyamaka, pramana, and Jain sources mapped into executable carriers from the original texts, every mapping priced as the stipulation it is (syat)"
+requires-python = ">=3.10"
+dependencies = []
+license = {text = "MIT"}
+
+[tool.setuptools]
+packages = ["easternlib", "easternlib.checks", "carriers"]

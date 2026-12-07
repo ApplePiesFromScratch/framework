@@ -1,0 +1,43 @@
+{
+  "chain": [
+    "6c79c78a678a1f4e"
+  ],
+  "claims": [
+    {
+      "claim": "e IS AN INTERVAL, NOT A NUMBER: the forward reading increases, the backward reading decreases, and they straddle at every resolution. What the mechanism produces is a bracket carrying its cut \u2014 collapsing it to a decimal drops exactly the thing that made it derivable",
+      "cut": "n in (2, 8, 64, 512, 4096)",
+      "discharged": 5,
+      "falsifier": "exhibit a resolution where the forward reading exceeds the backward one, or where either loses monotonicity",
+      "held": true,
+      "scope": 5,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "REFINING THE CUT NARROWS THE BRACKET, AND COSTS MORE: the width strictly decreases as resolution increases. 'Converging' here is a statement about a budget against a resolution, not a limit being taken",
+      "cut": "n in (2, 8, 64, 512, 4096)",
+      "discharged": 4,
+      "falsifier": "exhibit consecutive resolutions where the bracket widens",
+      "held": true,
+      "scope": 4,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "ROOTS STRADDLE TOO: the two readings of 'p times what gives v' are p and v/p, they bracket the root at every iterate, and the two-fork mean refines. This is the same fork structure as the integration ladder, not a separate technique",
+      "cut": "three values, five iterates each",
+      "discharged": 15,
+      "falsifier": "exhibit an iterate where the bracket fails to straddle or fails to narrow",
+      "held": true,
+      "scope": 15,
+      "tier": "FORCED-on-cut"
+    }
+  ],
+  "claims_without_falsifier": 0,
+  "nonclaims": [
+    "NOT claimed: that e does not exist. It is claimed that what this mechanism produces is an interval with a stated cut, and that quoting a bare decimal drops the cut.",
+    "NOT claimed: that these brackets are the tightest available. They are what the two readings give.",
+    "NOT claimed: that 'as the cut refines' is a limit. It is a load statement against a resolution."
+  ],
+  "source_sha256_16": "01da07939e5d4297",
+  "suite": "CONSTANTS \u2014 intervals carrying their cut",
+  "verdict": "FORCED-on-cut"
+}

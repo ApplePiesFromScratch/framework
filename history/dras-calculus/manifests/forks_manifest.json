@@ -1,0 +1,61 @@
+{
+  "chain": [
+    "46b106237bcdb05e"
+  ],
+  "claims": [
+    {
+      "claim": "TWO READINGS BRACKET THE TRUTH: reading before and after the step straddle the exact value from opposite sides. A single reading gives a number with no indication of how wrong it is",
+      "cut": "quadratic and cubic, three step sizes",
+      "discharged": 6,
+      "falsifier": "exhibit a case in scope where the exact value falls outside the two-fork bracket",
+      "held": true,
+      "scope": 6,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "THE MID-FORK ERROR RATIO IS EXACTLY MINUS ONE HALF: measured in exact arithmetic across quadratic and cubic cases at three step sizes. It was not searched for or tuned \u2014 it is a fact about the three forks",
+      "cut": "two integrands, three step sizes",
+      "discharged": 6,
+      "falsifier": "exhibit a quadratic or cubic case in scope with a different ratio",
+      "held": true,
+      "scope": 6,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "THE WEIGHT 2/3 IS FORCED BY THAT RATIO and gives results exact through cubic. Readers who know numerical methods will recognise Simpson's rule; arriving at a known-correct method by an independent route is confirmation, and no priority is claimed",
+      "cut": "two integrands, three step sizes",
+      "discharged": 6,
+      "falsifier": "exhibit a cubic-or-lower case in scope where the weight 2/3 is not exact",
+      "held": true,
+      "scope": 6,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "THE TWO-FORK MEAN IS EXACT ONLY THROUGH LINEAR: exact for constant and linear integrands, and it departs from quadratic onward. This is the scope of the method",
+      "cut": "constant and linear versus quadratic",
+      "discharged": 5,
+      "falsifier": "exhibit a quadratic integrand where the two-fork mean is exact",
+      "held": true,
+      "scope": 5,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "THE RATIO IS EXACT ONLY WHILE THE SECOND-ORDER TERM LEADS: for fourth and fifth powers it is not exactly minus one half, only converging toward it as the step refines. There is no universal correction term",
+      "cut": "two higher integrands, three sizes",
+      "discharged": 6,
+      "falsifier": "exhibit a fourth or fifth power case in scope whose ratio is exactly minus one half",
+      "held": true,
+      "scope": 6,
+      "tier": "FORCED-on-cut"
+    }
+  ],
+  "claims_without_falsifier": 0,
+  "nonclaims": [
+    "NOT claimed: that there is a universal correction term. The ratio is regime-bounded, as stated above.",
+    "NOT claimed: that each extra fork is free. More readings cost more computation; where you stop is a budget decision.",
+    "NOT claimed: any priority for the weight 2/3. It coincides with Simpson's rule and the route, not the destination, is what is new here."
+  ],
+  "source_sha256_16": "f56b113e7d51d2a3",
+  "suite": "FORKS \u2014 the reading ladder",
+  "verdict": "FORCED-on-cut"
+}

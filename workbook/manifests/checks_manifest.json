@@ -1,0 +1,129 @@
+{
+  "checks": [
+    {
+      "check": "m1_agree_on_v2",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m1_closure_min",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m1_lnc",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m1_lem",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m1_dn",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m2_closure_prod_leaks",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m2_closure_min_holds",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m2_lnc_fails",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m2_lem_fails",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m2_dn_survives",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m2_liar_v2_empty",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m2_liar_v3_half",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m2_lukasiewicz_closes_and_lem_holds",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m3_fields_primes_only",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m3_naturals_dont_close_sub",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m3_roots_mod5",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m3_roots_mod3_empty",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m1_closure_prod",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m1_implies",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m4_gauge_invariant",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m4_collision_exact",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m4_chain_cancels",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m4_dead_isolator_refuses",
+      "passed": true,
+      "tier": "FORCED"
+    },
+    {
+      "check": "m4_ops_to_six",
+      "passed": true,
+      "tier": "FORCED"
+    }
+  ],
+  "passed": 24,
+  "source_sha256_16": "0a877b2b0fe5fb5f",
+  "suite": "formal-systems-engineering-workbook",
+  "total": 24,
+  "verdict": "PASS"
+}

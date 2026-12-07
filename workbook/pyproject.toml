@@ -1,0 +1,6 @@
+[project]
+name = "formal-systems-workbook"
+version = "1.0.0"
+description = "Formal Systems Engineering: a V, G, theta workbook, built as you learn it"
+requires-python = ">=3.10"
+dependencies = []

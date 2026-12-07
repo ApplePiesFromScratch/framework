@@ -1,0 +1,8 @@
+{
+  "registry": {"import": ["easternlib.checks"],
+               "attr": "easternlib.core:CHECKS"},
+  "mutate": ["easternlib/checks/daoist.py",
+             "easternlib/checks/buddhist.py",
+             "easternlib/checks/jain.py",
+             "carriers/chinese.py", "carriers/indic.py"]
+}

@@ -1,0 +1,41 @@
+{
+  "chain": [],
+  "claims": [
+    {
+      "claim": "THE CHAIN RULE IS CANCELLATION: the shared channel appears on the top of one ratio and the bottom of the other and cancels. It is not a theorem about composing functions \u2014 it is arithmetic on ratios that share a cut",
+      "cut": "five nested triples",
+      "discharged": 5,
+      "falsifier": "exhibit two cuts sharing a channel whose ratios do not cancel",
+      "held": true,
+      "scope": 5,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "THE PRODUCT RULE FALLS OUT OF LOAD COMBINATION: combining two patterns combines their channels, and the Leibniz form is what that arithmetic gives. It is not a separate theorem",
+      "cut": "four pattern pairs",
+      "discharged": 4,
+      "falsifier": "exhibit two patterns whose combined channel differs from the Leibniz form",
+      "held": true,
+      "scope": 4,
+      "tier": "FORCED-on-cut"
+    },
+    {
+      "claim": "ABSOLUTE RECONFIGURATION IS GAUGE: rescaling every channel by any factor leaves every rate unchanged, so the channel value alone carries no information. There is no fact about how fast something reconfigures in itself \u2014 only how it compares to what it was cut against",
+      "cut": "four rescaling factors",
+      "discharged": 4,
+      "falsifier": "exhibit a uniform rescaling of channels that changes a rate",
+      "held": true,
+      "scope": 4,
+      "tier": "FORCED-on-cut"
+    }
+  ],
+  "claims_without_falsifier": 0,
+  "nonclaims": [
+    "NOT claimed: that the cut is priced. Choosing what to measure against is the floor and is not derived.",
+    "NOT claimed: that standard calculus is wrong. It picks a variable and treats it as privileged, which is a good working choice. The claim is narrower: that it is a choice.",
+    "NOT claimed: that these results hold past the enumerated cases. Each was checked over a stated finite set."
+  ],
+  "source_sha256_16": "85933dc8db4a0976",
+  "suite": "CUTS \u2014 rates as ratios",
+  "verdict": "FORCED-on-cut"
+}
