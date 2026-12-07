@@ -2,6 +2,8 @@
 
 [![check](https://github.com/ApplePiesFromScratch/framework/actions/workflows/check.yml/badge.svg)](https://github.com/ApplePiesFromScratch/framework/actions/workflows/check.yml)
 
+By James Pugmire. Formalised in Lean, Python and C with Claude (Anthropic) under his direction; see [Authorship](AUTHORSHIP.md).
+
 Propagation Logic, by James Pugmire. Every formal system is a choice of three parameters:
 - a value space **V**;
 - a gradient family **G**;
@@ -73,5 +75,14 @@ Siblings:
 - **chip:** the method on microcontrollers.
 - **physics:** relational mechanics.
 - **rigor:** the instruments.
+
+## Authorship
+
+The model is James Pugmire's: Propagation Logic (V, G, θ and the operator P/G→Q), the rate calculus with no
+independent variable, de-reification, the error mechanics, relational mechanics and the useful pattern, and the
+pedagogy. He built the logic and the calculus first, as an independent researcher. The formalisation in Lean, Python
+and C was produced with Claude (Anthropic), working as the implementation tool under his direction: he set the rules,
+predicted where errors would enter, and caught the reifications the model kept reintroducing. The planted faults,
+sealed kill lines and audits here are his method for catching them. Full statement: [AUTHORSHIP.md](AUTHORSHIP.md).
 
 MIT (see LICENSE). Each folder keeps the licence it came with.
