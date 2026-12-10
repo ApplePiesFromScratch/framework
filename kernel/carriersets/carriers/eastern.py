@@ -424,7 +424,8 @@ CARRIERS = [{'id': 105,
               'check': 'hetucakra_nine_positions'}],
   'breaks': [{'claim': "schema-only accounts of inference: mark 3 is about the sign's TRIGGER semantics, not the "
                        'schema — validity and meaning audited separately',
-              'cite': 'Hetucakraḍamaru; the modus POST4 finding is the same distinction, rediscovered'}],
+              'cite': 'Hetucakraḍamaru; the modus POST4 finding draws a distinction whose verdicts agree, from its '
+                      'own primitives'}],
   'useful_for': ['feature selection (never fires on negatives)', 'alert design', 'diagnostic test evaluation'],
   'eastern_id': 18},
  {'id': 123,

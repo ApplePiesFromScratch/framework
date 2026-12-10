@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Recover the calculi: finite probability, C² qubit, 1+1 metric.
+"""Reach the outputs of three calculi: finite probability, C² qubit, 1+1 metric.
+The outputs agree; the calculi's own primitives are not carried by the agreement.
 
 FORCED = this file just computed it.
 STIPULATED = the name of the theory, not extra axioms.

@@ -306,65 +306,65 @@
  {
   "carrier": "TRAIRUPYA",
   "claim": "schema-only accounts of inference: mark 3 is about the sign's TRIGGER semantics,",
-  "cite": "Hetucakra\u1e0damaru; the modus POST4 finding is the same distinc",
+  "cite": "Hetucakra\u1e0damaru; the modus POST4 finding draws a distinction",
   "tier": "PRESUMED",
   "sha_prev": "4d82b53297ff97f1",
-  "sha": "e76ff1d1f98dfcd7"
+  "sha": "936d90c3cf77e77b"
  },
  {
   "carrier": "SAPTABHANGI",
   "claim": "the seven bha\u1e45gas = the 7 nonempty mode-subsets, all realizable on the sva/para ",
   "check": "saptabhangi_seven_exact",
   "tier": "FORCED",
-  "sha_prev": "e76ff1d1f98dfcd7",
-  "sha": "234aef0906e60725"
+  "sha_prev": "936d90c3cf77e77b",
+  "sha": "3293206438d6d888"
  },
  {
   "carrier": "SAPTABHANGI",
   "claim": "probabilistic readings of sy\u0101t: nothing in the model is graded \u2014 the index is a ",
   "cite": "katha\u00f1cit gloss; the model",
   "tier": "PRESUMED",
-  "sha_prev": "234aef0906e60725",
-  "sha": "8b4c9e72e8a0caa4"
+  "sha_prev": "3293206438d6d888",
+  "sha": "28afba639344a6dc"
  },
  {
   "carrier": "AVAKTAVYA",
   "claim": "bha\u1e45ga 3 \u2260 bha\u1e45ga 4 with identical extensional content; no injection of 7 into 4",
   "check": "saptabhangi_successive_vs_simultaneous",
   "tier": "FORCED",
-  "sha_prev": "8b4c9e72e8a0caa4",
-  "sha": "62d4e3b12fc53b5d"
+  "sha_prev": "28afba639344a6dc",
+  "sha": "02b56d129ebb4379"
  },
  {
   "carrier": "AVAKTAVYA",
   "claim": "the identification saptabha\u1e45g\u012b = FOUR (or any 4-valued logic): it provably loses",
   "cite": "pigeonhole + the mode analysis",
   "tier": "PRESUMED",
-  "sha_prev": "62d4e3b12fc53b5d",
-  "sha": "ec89ddb1de37c79c"
+  "sha_prev": "02b56d129ebb4379",
+  "sha": "a8a561360592e5d6"
  },
  {
   "carrier": "SYAT_RIDER",
   "claim": "unindexed pair explodes; indexed pair has no clash; fusion refused on the non-co",
   "check": "syat_rider_blocks_explosion",
   "tier": "FORCED",
-  "sha_prev": "ec89ddb1de37c79c",
-  "sha": "14b07e8f809bd8d6"
+  "sha_prev": "a8a561360592e5d6",
+  "sha": "fd0a1d14f96a1606"
  },
  {
   "carrier": "SYAT_RIDER",
   "claim": "paraconsistency-via-glut readings of the Jains: the mechanism is parameterizatio",
   "cite": "the model separates them cleanly",
   "tier": "PRESUMED",
-  "sha_prev": "14b07e8f809bd8d6",
-  "sha": "8ac57a544d6e1db5"
+  "sha_prev": "fd0a1d14f96a1606",
+  "sha": "20642faca3c83c04"
  },
  {
   "verdict": "PASS/STIPULATED (sy\u0101t)",
   "checks": 22,
   "claims": 45,
   "paid": 22,
-  "sha_prev": "8ac57a544d6e1db5",
-  "sha": "ec7c61369de82e66"
+  "sha_prev": "20642faca3c83c04",
+  "sha": "9902854c82981eb0"
  }
 ]

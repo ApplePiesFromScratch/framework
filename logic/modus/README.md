@@ -51,7 +51,7 @@ hot = E.detach(reading, classify)   # tier: weakest link; riders: conserved;
                                     # equivocation: raises at the type level
 E.route_refutation(...)             # MT as tier-routed auditing —
                                     # weakest suspect eats it first;
-                                    # all-FORCED recovers classical MT
+                                    # all-FORCED: verdicts agree with classical MT
 ```
 
 Rider 1 (token identity) is enforced — `detach()` raises `EquivocationError` on a mismatched middle term. Rider 2 (the threshold/degree) is metered — chained degrees match the Łukasiewicz bound exactly. Rider 3 (currency/context) is conserved — stipulations union through every detachment, and *clean* classical detachment is a privilege granted only to FORCED, rider-free tokens. Refutation routes weakest-tier-first (Duhem–Quine with a chart of accounts) and collapses to classical MT when everything is FORCED. [FORCED — the five `engine_*` checks] `demos/pipeline.py` runs one inference twice — classical and metered — and prints both invoices.

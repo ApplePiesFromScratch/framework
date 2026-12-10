@@ -353,7 +353,7 @@ Two different labelings of one structure: the edge lists differ token-by-token w
 All nine positions decided: valid = {2, 8} (present in sapakṣa, absent from ALL vipakṣa), viruddha = {4, 6} (the sign proves the opposite), the rest inconclusive — grounded on the classical instance kṛtakatvāt ('because produced'). vipakṣe asattvam is trigger PRECISION from the modus inverter battery: the sign must never fire on the counter-class. Dignāga wrote a detector-fitness spec and ran the whole configuration space, ~5th c. CE.
 
 - **Forces** [FORCED] ✓ the nine positions decided by the three marks: valid exactly {2,8}, viruddha exactly {4,6}, grounded semantically — `hetucakra_nine_positions`
-- **Breaks** [PRESUMED] schema-only accounts of inference: mark 3 is about the sign's TRIGGER semantics, not the schema — validity and meaning audited separately (Hetucakraḍamaru; the modus POST4 finding is the same distinction, rediscovered)
+- **Breaks** [PRESUMED] schema-only accounts of inference: mark 3 is about the sign's TRIGGER semantics, not the schema — validity and meaning audited separately (Hetucakraḍamaru; the modus POST4 finding draws a distinction whose verdicts agree, from its own primitives)
 
 *Useful for:* feature selection (never fires on negatives); alert design; diagnostic test evaluation
 

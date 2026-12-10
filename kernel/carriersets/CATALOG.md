@@ -498,7 +498,7 @@ Obligation as necessity over ideal worlds. The one theorem everyone wants — ob
 Negation generalized from a mirror to a rotation: NOT^n is the identity. At n=2 the cycle IS classical negation and all 15 laws return; for n>2 the value-reading LNC/LEM die at interior points because a rotation is not a complement.
 
 **Forces**
-- **FORCED** `post_cyclic` — NOT has order exactly n; n=2 recovers the full classical signature; interior witnesses for value-reading failures
+- **FORCED** `post_cyclic` — NOT has order exactly n; at n=2 the tables agree with the full classical signature; interior witnesses for value-reading failures
   - *NOT has order n (n=4 verified: 1/3->2/3->1->0->1/3); n=2 recovers all 15 classical laws; at v=1/3 the value-reading witnesses: min(v,NOT v)=1/3 != 0, max=2/3 != 1*
 
 **Breaks on**
@@ -2486,7 +2486,7 @@ All nine positions decided: valid = {2, 8} (present in sapakṣa, absent from AL
   - *all nine wheel positions decided by the trairupya: valid = {2, 8} (present in sapaksa, absent from ALL vipaksa), viruddha = {4, 6} (the sign proves the opposite), the rest anaikantika — and grounded o*
 
 **Breaks on**
-- *PRESUMED* — schema-only accounts of inference: mark 3 is about the sign's TRIGGER semantics, not the schema — validity and meaning audited separately  (Hetucakraḍamaru; the modus POST4 finding is the same distinction, rediscovered)
+- *PRESUMED* — schema-only accounts of inference: mark 3 is about the sign's TRIGGER semantics, not the schema — validity and meaning audited separately  (Hetucakraḍamaru; the modus POST4 finding draws a distinction whose verdicts agree, from its own primitives)
 
 **Useful for:** feature selection (never fires on negatives) · alert design · diagnostic test evaluation
 

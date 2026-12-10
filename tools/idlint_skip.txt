@@ -2,3 +2,13 @@
 carriers/docs/every-number-is-a-rule-corrected.md  # James's workbook, verbatim; these lines warn against the error
 kernel/carriersets/docs/every-number-is-a-rule-corrected.md  # the same workbook, synced copy
 kernel/docs/every-number-is-a-rule-corrected (1).md  # the same workbook, an earlier copy
+kernel/docs/letters-that-stand-for-numbers (1).md  # James's workbook, verbatim
+kernel/docs/numbers-and-why-they-work (1).md  # James's workbook, verbatim
+kernel/docs/shapes-and-why-they-measure-out (1).md  # James's workbook, verbatim
+arithmetic/peano/README.md:26  # quotes the mirror error ("arithmetic is really just process") in order to refuse it
+carriers/docs/letters-that-stand-for-numbers (1).md  # James's workbook, verbatim
+carriers/docs/numbers-and-why-they-work (1).md  # James's workbook, verbatim
+carriers/docs/shapes-and-why-they-measure-out (1).md  # James's workbook, verbatim
+kernel/carriersets/docs/letters-that-stand-for-numbers (1).md  # James's workbook, verbatim
+kernel/carriersets/docs/numbers-and-why-they-work (1).md  # James's workbook, verbatim
+kernel/carriersets/docs/shapes-and-why-they-measure-out (1).md  # James's workbook, verbatim

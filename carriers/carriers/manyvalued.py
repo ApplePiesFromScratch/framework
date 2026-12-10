@@ -11,7 +11,7 @@ CARRIERS = [
            "15 laws return; for n>2 the value-reading LNC/LEM die at "
            "interior points because a rotation is not a complement."),
   forces=[
-   dict(claim="NOT has order exactly n; n=2 recovers the full classical "
+   dict(claim="NOT has order exactly n; at n=2 the tables agree with the full classical "
               "signature; interior witnesses for value-reading failures",
         check="post_cyclic")],
   breaks=[
