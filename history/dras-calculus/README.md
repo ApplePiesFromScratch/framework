@@ -67,16 +67,22 @@ Magnitude is path-independent. **Carried load is not.** Vented load equals twice
 the excess travel, so load returns only where the path reverses — and the
 least-load path is exactly the non-reversing one, verified over 66,429 paths.
 
-This is the state-function / path-function split from thermodynamics, reached
-from a different direction. Confirmation, not discovery.
+The outputs agree with the state-function / path-function split thermodynamics
+records: net change set by the endpoints, carried cost set by the route. The
+primitives differ. Thermodynamics takes energy as a state of a system and heat
+and work as transfers along a process; here magnitude and load are both readings
+of one propagation, counted path by path. Agreeing outputs leave two accounts.
 
 ---
 
 ## The reading ladder, and where it stops
 
 The mid-fork error ratio is exactly **−1/2** for quadratic and cubic, which
-*forces* the weight **2/3**, exact through cubic. That coincides with Simpson's
-rule; the route differs, not the destination.
+*forces* the weight **2/3**, exact through cubic. The weight agrees with the
+midpoint weight of Simpson's rule on every polynomial through cubic. Simpson's
+rule starts from an integral over the reals, approximated by a fitted parabola;
+here the weight is forced by the error ratio between forks, with no integral or
+real line posited. The weights agree; the methods stay two.
 
 **Scope, which is the specification and not a caveat:**
 

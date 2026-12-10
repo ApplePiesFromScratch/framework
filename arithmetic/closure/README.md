@@ -57,10 +57,12 @@ Not imported, not defined. A prime closure is one in which **no two non-trivial
 patterns can wholly cancel one another** — no annihilating pair, equivalently
 every pattern reversible.
 
-Checked against classical primality on every closure from 2 to 59: they
-coincide. Classical primality is used *only* as a reference to check agreement,
-never to define. The derivation stands or falls on that coincidence, which is
-checkable and checked.
+Checked against classical primality on every closure from 2 to 59: the
+verdicts agree. Classical primality is used *only* as a reference to check
+agreement, never to define; it starts from divisibility of posited integers,
+where the derivation here starts from cancellation between patterns. The
+derivation stands or falls on that agreement of verdicts, which is checkable
+and checked.
 
 ---
 

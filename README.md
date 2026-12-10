@@ -71,7 +71,7 @@ verdict, so a change in any verdict fails the run. Several checks carry planted 
 - the harness itself, fed a wrong recorded verdict.
 
 Siblings:
-- **PL-LEAN:** the calculus and backpropagation proved in Lean with no axioms, and a C version checked against them.
+- **PL-LEAN:** the calculus and its backward sweep proved in Lean with no axioms, and a C version checked against them.
 - **chip:** the method on microcontrollers.
 - **physics:** relational mechanics.
 - **rigor:** the instruments.

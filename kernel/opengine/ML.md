@@ -25,7 +25,7 @@ A model isolates some slots (weights, context), ignores the rest, runs a sim, re
 | mint | this checkpoint, this seed | val-eq of two runs as “the” model |
 | μ | new vocab item, LoRA rank, bigger ctx | public if you stamp it |
 
-Autograd is dual mix (`ε²=0`). That is the Q-kernel Reading. Backprop is chain: shared channel cancels. `ml.py` affine `y=3x` at 2: pair `(6,3)`, rate 3. Then `z=y²`: `(36,36)`, rate vs x is 36.
+Autograd and the Q-kernel Reading give the same pairs on these nets. Autograd takes floats and a dual mix (`ε²=0`) on functions of an input as primitive; the kernel takes readings on Q and the moves. On the kernel the chain step is a shared channel cancelling. `ml.py` affine `y=3x` at 2: pair `(6,3)`, rate 3. Then `z=y²`: `(36,36)`, rate vs x is 36.
 
 ---
 

@@ -17,7 +17,7 @@ What is here (James Pugmire's framework):
   2x2 upper-triangular product in all four entries; the bathtub `when`;
 - beside them, Lean's own junk values (10/0 = 0) for contrast.
 
-The full build (zero-axiom foundation, backpropagation proved equal to forward rates, an axiom-free ring procedure,
+The full build (zero-axiom foundation, the backward sweep proved equal to forward rates, an axiom-free ring procedure,
 division by rule 4, a C version checked against Lean) lives in the LEAN repository. MIT: math should not be gated.
 -/
 

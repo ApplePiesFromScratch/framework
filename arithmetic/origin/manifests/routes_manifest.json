@@ -63,9 +63,9 @@
     "NOT claimed: that the mechanism route grounds arithmetic. It relocates the stipulation and makes it smaller. Grounding from inside trades upward; it does not terminate.",
     "NOT claimed: that Peano's axioms are wrong. They are visible AS stipulations, and their consequences are forced. That is what an axiom set is for.",
     "NOT claimed: that agreement on a finite cut establishes agreement everywhere. Both routes are checked on all pairs from {0..8} and the lift is UNPAID.",
-    "NOT claimed: any priority for the derived results. Several coincide with standard mathematics. Reaching established results by an independent route is confirmation that the route works, not a discovery."
+    "NOT claimed: any priority for the derived results. Several agree in statement with standard mathematics while starting from different primitives. Agreeing outputs are not one method and confirm neither route."
   ],
-  "source_sha256_16": "2bd96d54f4292a77",
+  "source_sha256_16": "be676263c8b17403",
   "suite": "ROUTES \u2014 mechanism and axiom, compared",
   "verdict": "CONDITIONAL"
 }

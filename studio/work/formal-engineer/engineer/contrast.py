@@ -3,7 +3,7 @@
 ROWS = [
     ("AND on bits",
      "AND is AND",
-     "min and prod coincide on V2; grow V before identity"),
+     "min and prod agree on V2; grow V before claiming identity"),
     ("LEM fails",
      "the logic is defective",
      "this G + this θ on this V; L3 next door holds LEM"),

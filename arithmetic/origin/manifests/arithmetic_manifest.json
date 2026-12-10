@@ -24,7 +24,7 @@
       "tier": "FORCED-on-cut"
     },
     {
-      "claim": "PRIMALITY DERIVED: 'no annihilating pair' and 'every pattern reversible' and classical primality coincide on every closure",
+      "claim": "PRIMALITY DERIVED: 'no annihilating pair' and 'every pattern reversible' and classical primality agree on every closure",
       "cut": "closures 2..59",
       "discharged": 58,
       "falsifier": "exhibit a closure where the three criteria disagree",
@@ -58,7 +58,7 @@
     "NOT claimed: that classical primality is wrong. It is used as a reference to check agreement, never to define. The derivation stands or falls on the coincidence, which is checkable and checked.",
     "NOT claimed: that the unbounded integers are constructed here. They are the limit of refusing to close; this suite enumerates closures, which are finite by construction."
   ],
-  "source_sha256_16": "07b23c43791ea6e4",
+  "source_sha256_16": "cf8b466834cddf8b",
   "suite": "NUMBERS \u2014 number theory from closure",
   "verdict": "FORCED-on-cut"
 }

@@ -47,7 +47,7 @@
     "NOT claimed: that these results hold past their declared scopes. Lifting requires induction over path length, which is a schema and is UNPAID.",
     "NOT claimed: that standard calculus is wrong to say an integral is path-independent. It is right about the magnitude channel and silent about the cost channel."
   ],
-  "source_sha256_16": "28094afd56ade351",
+  "source_sha256_16": "13a36a23d0d50c79",
   "suite": "ACCUMULATION \u2014 telescoping, and the cost channel",
   "verdict": "FORCED-on-cut"
 }

@@ -77,7 +77,7 @@ True risk: accumulate on unlistable Ω (error 2, 25).
 PAC “with high probability”: leftover sent toward 0.
 R^d features: host as ground.
 Softmax as belief: project as system.
-Backprop as “the” derivative: one combinator (dual).
+Backprop as “the” derivative: one sweep direction, whose outputs agree with the forward reading's.
 Scale: leftover → 0 at ∞.
 
 Doctor: list Ω, list weight-V or stamp float, keep train and test on one journal line, stamp intern/host `=`, empty Ω is θ.

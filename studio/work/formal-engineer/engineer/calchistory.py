@@ -139,8 +139,8 @@ ERAS = [
     },
     {
         "when": "19th–20th c.",
-        "name": "dual numbers / forward AD",
-        "V": "R[ε]/ε²=0  or  Q-pairs",
+        "name": "dual numbers; forward AD (agreeing outputs, two methods)",
+        "V": "R[ε]/ε²=0 (dual numbers); a program over R or floats (forward AD)",
         "G": "Leibniz mix; extract r",
         "theta": "ε²=0 by algebra, not by taking a limit",
         "closed": "exact first channel on the listed maps",

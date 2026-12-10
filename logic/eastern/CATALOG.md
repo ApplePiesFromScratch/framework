@@ -291,7 +291,7 @@ Decided by enumeration: rejecting all four corners is UNSATISFIABLE under paryud
 
 **The mapping (stipulated):** V = pure relational structures (graphs, no unary labels); G = automorphisms; node deletion (context surgery); θ = orbit membership — the only 'identity' available
 
-In a pure relational signature, a node's identity is its automorphism orbit: in C6 every node is one orbit — nothing distinguishes any node intrinsically; in P4 the only identities are relational roles. Delete a node and its neighbors' properties change: properties are borrowed from relations. That is the entire content of śūnyatā as 24.18 states it — relationality, not absence.
+In a pure relational signature, a node's identity is its automorphism orbit: in C6 every node is one orbit — nothing distinguishes any node intrinsically; in P4 the only identities are relational roles. Delete a node and its neighbors' properties change: properties are borrowed from relations. This model reads śūnyatā, as 24.18 states it, as relationality, not absence.
 
 - **Forces** [FORCED] ✓ C6 vertex-transitive (one orbit); P4 orbits = relational roles; deletion changes neighbors' properties — `sunyata_relational_identity`
 - **Breaks** [PRESUMED] nihilist readings: the relational structure is fully real; what is absent is only the intrinsic layer (MMK 24.18's equation chain is the refutation)

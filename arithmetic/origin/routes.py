@@ -158,9 +158,9 @@ def audit():
                 "agreement everywhere. Both routes are checked on "
                 f"{CUT} and the lift is UNPAID.")
     S_.nonclaim("NOT claimed: any priority for the derived results. Several "
-                "coincide with standard mathematics. Reaching established "
-                "results by an independent route is confirmation that the "
-                "route works, not a discovery.")
+                "agree in statement with standard mathematics while starting "
+                "from different primitives. Agreeing outputs are not one "
+                "method and confirm neither route.")
     return S_
 
 

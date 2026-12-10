@@ -12,12 +12,14 @@ their corollary.
 they disagreed, that would be reported as a refutation, not resolved in favour
 of the classical definition.
 
-## Known-result correspondence
+## Known-result agreement
 
-Several results here coincide with standard mathematics: the cyclic group
-structure of Z/nZ, the field condition on Z/pZ, Lagrange's theorem, Fermat's
-little theorem. **Arriving at established results by an independent route is
-the expected outcome, not a discovery claim.** No priority is asserted for any
+Several statements here agree with statements of standard mathematics: the
+cyclic group structure of Z/nZ, the field condition on Z/pZ, Lagrange's
+theorem, Fermat's little theorem. **The primitives differ:** those results
+start from the integers and reduce them; these start from closure, with no
+integers posited. Agreeing statements are not one derivation, and the
+agreement is not a discovery claim. No priority is asserted for any
 of them. What is claimed is the derivation order: that they follow from closure
 without the integers being posited first.
 

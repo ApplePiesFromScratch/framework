@@ -18,7 +18,7 @@ It holds:
 - the diary's five rules (isolate, mix, rate, chain, mix as a 2×2 product);
 - Lean's junk values beside them, for contrast.
 
-The full build lives in the LEAN repository: the zero-axiom foundation, backpropagation proved equal to forward
+The full build lives in the LEAN repository: the zero-axiom foundation, the backward sweep proved equal to forward
 rates, an axiom-free ring procedure whose normal forms stay labels, division by rule 4 with per-node refusal, and a C
 version checked against Lean and Python.
 

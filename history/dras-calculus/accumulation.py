@@ -17,9 +17,11 @@ The magnitudes cancel in the middle. The LOAD does not. Two paths between
 the same endpoints have identical net change and different carried cost,
 and the difference is exactly how much the path reversed.
 
-That is the state-function / path-function split thermodynamics found:
-energy depends on endpoints, heat and work depend on route. Reaching it
-from a different direction is confirmation, not discovery.
+The outputs agree with the state-function / path-function split
+thermodynamics records: energy depends on endpoints, heat and work depend
+on route. Thermodynamics takes energy as a state and heat and work as
+transfers; here both are readings of one propagation. The agreement is of
+outputs, and it confirms neither account.
 
 Running this file IS its audit.
 """

@@ -76,7 +76,7 @@ def audit():
         derived = (not has_annihilating_pair(n)) and all_reversible(n)
         ok_prime &= (derived == classical_prime(n))
     S.add("PRIMALITY DERIVED: 'no annihilating pair' and 'every pattern "
-          "reversible' and classical primality coincide on every closure",
+          "reversible' and classical primality agree on every closure",
           ok_prime, n_prime, n_prime, True,
           "exhibit a closure where the three criteria disagree",
           f"closures {RANGE.start}..{RANGE.stop - 1}")

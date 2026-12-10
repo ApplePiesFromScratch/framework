@@ -29,6 +29,8 @@ CHECKS = [
     ("history: dras-calculus", "history/dras-calculus", "python3 tests/run.py", r"BUILD PASSED", "historical; see HISTORY_NOTE.md"),
     ("teaching: lessons", "teaching/lessons", "python3 tests/run.py", r"BUILD PASSED", ""),
     ("teaching: student", "teaching/student", "python3 tests/run.py", r"REPO VERDICT\s+: PASS / STIPULATED", ""),
+    ("tools: idlint (agreeing outputs are not one method)", ".", "python3 tools/idlint.py", r"idlint: PASS", "rigor RIGOR.md rule 10"),
+    ("tools: idlint plants", ".", "python3 tools/idlint.py --plant && printf 'The sweep is known else''where as backpropagation.\\n' > /tmp/_id_plant.md && ! python3 tools/idlint.py /tmp/_id_plant.md > /dev/null && echo PLANT_CAUGHT", r"PLANT_CAUGHT", ""),
 ]
 
 def main(plant=False):

@@ -79,7 +79,7 @@ Dual dumps the extra `2` into the **channel** (Leibniz leak on bits).
 Complex dumps `i²=-1` into the **value** (`1-1=0`) and still writes channel `2`.  
 One pair type. Four G. Four remainders.
 
-Readings in the workbook are dual numbers (`ε²=0`) on Q. Complex is the same slots with a different square-rule. The book’s Ch.20 line “grow V to include `i`” is this adjunction, not a new ontology.
+Readings in the workbook are pairs on Q under mix. Dual numbers (`ε²=0`) give the same pairs from a different primitive, an ε adjoined to the reals; the outputs agree and the two stay two. Complex uses the same two slots with a different square-rule. The book’s Ch.20 line “grow V to include `i`” is this adjunction, not a new ontology.
 
 ---
 

@@ -2398,7 +2398,7 @@ Decided by enumeration: rejecting all four corners is UNSATISFIABLE under paryud
 **Reified reading refused:** śūnyatā as Nothingness/the Void — nihilism about existence  
 **Reading formalized:** emptiness = absence of svabhāva (intrinsic own-being), IDENTIFIED with dependent co-arising: things exist, relationally; the verse equates four terms — dependent arising = emptiness = dependent designation (prajñapti upādāya) = the middle path
 
-In a pure relational signature, a node's identity is its automorphism orbit: in C6 every node is one orbit — nothing distinguishes any node intrinsically; in P4 the only identities are relational roles. Delete a node and its neighbors' properties change: properties are borrowed from relations. That is the entire content of śūnyatā as 24.18 states it — relationality, not absence.
+In a pure relational signature, a node's identity is its automorphism orbit: in C6 every node is one orbit — nothing distinguishes any node intrinsically; in P4 the only identities are relational roles. Delete a node and its neighbors' properties change: properties are borrowed from relations. This model reads śūnyatā, as 24.18 states it, as relationality, not absence.
 
 **Forces**
 - **FORCED** `sunyata_relational_identity` — C6 vertex-transitive (one orbit); P4 orbits = relational roles; deletion changes neighbors' properties

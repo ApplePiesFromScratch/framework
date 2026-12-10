@@ -79,12 +79,15 @@ apply to the mechanism route unchanged.
 
 ---
 
-## On coinciding with standard mathematics
+## On agreeing with standard mathematics
 
-Several results here — Lagrange, Fermat, the ring laws — coincide with
-established mathematics. **Arriving at established results by an independent
-route is confirmation that the route works, not a discovery.** No priority is
-claimed for any of them. What is claimed is the derivation *order*, and that is
+Several statements here (Lagrange's theorem, Fermat's little theorem, the ring
+laws) agree with statements of established mathematics on every closure
+checked. **The primitives differ:** established number theory takes the
+integers as given and reduces them modulo n; here the closure is the only
+primitive and no integers are posited. Agreeing statements do not make the two
+derivations one, and the agreement is not offered as confirmation of either.
+No priority is claimed for any of them. What is claimed is the derivation *order*, and that is
 checkable.
 
 ---

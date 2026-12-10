@@ -1,0 +1,4 @@
+# idlint skips: path  # reason
+carriers/docs/every-number-is-a-rule-corrected.md  # James's workbook, verbatim; these lines warn against the error
+kernel/carriersets/docs/every-number-is-a-rule-corrected.md  # the same workbook, synced copy
+kernel/docs/every-number-is-a-rule-corrected (1).md  # the same workbook, an earlier copy

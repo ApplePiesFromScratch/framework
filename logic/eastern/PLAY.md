@@ -24,9 +24,9 @@ record; the mapping is ours (syāt), the aptness is uncanny.
 
 This was the biggest shock of the build. syāt does not mean "maybe";
 it means *kathañcit*, "in a certain respect" — a mandatory standpoint
-index on every assertion. Formalized, that IS the modus engine's
-rider: syādvāda = **mandatory rider conservation**. And it does the
-same job: unindexed asti+nāsti explodes; rider-indexed, no clash
+index on every assertion. Formalized here, it reads as the modus
+engine's rider (syādvāda modelled as **mandatory rider conservation**),
+and the model blocks the same explosion: unindexed asti+nāsti explodes; rider-indexed, no clash
 exists at any standpoint (`syat_rider_blocks_explosion`). The Jains
 block explosion by *parameterization, not glut-designation* — they
 found the third road between classical explosion and paraconsistent
