@@ -65,7 +65,7 @@ def demonstrate_the_reification_is_optional():
 
 # --- the honest seam (GL-style) ------------------------------------------
 def the_seam():
-    """Where this stops, named. Two honesties the diary's own rigor demands."""
+    """Where this stops, named: two limits the diary records about its own checks."""
     print("THE SEAM  (named, not crossed)\n")
     print("  1. We check coherences on a FINITE STRETCH of the gradient.")
     print("     'Coherence propagates without drag' is shown to load N; the")

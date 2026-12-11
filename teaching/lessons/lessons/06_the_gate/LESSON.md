@@ -4,7 +4,7 @@
 system stops being a proposal and becomes an admitted, audited carrier —
 or gets refused, in public, by enumeration.*
 
-## What the gate demands
+## What passing the gate takes
 
 `register(Carrier(name, V, neg, AND, OR, D, expect, note))` performs two
 refusals before anything is admitted:

@@ -24,7 +24,7 @@ most frameworks skip: it **checks the bill**. If `Q.L > θ`, the result
 *decoheres* — it comes back flagged `available=False`, tagged
 `decoherent`, unusable downstream. Read that carefully: decoherence is
 **not an error**. Nothing went wrong. The context simply cannot afford the
-result, and the kernel refuses to pretend otherwise. A timeout, a blown
+result, and the kernel returns the refusal rather than a value. A timeout, a blown
 latency budget, an out-of-memory kill — these are decoherences your
 systems already perform; the kernel makes the arithmetic explicit.
 
