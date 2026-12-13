@@ -19,6 +19,7 @@ CHECKS = [
     ("kernel: opengine", "kernel", "python3 opengine/verify_all.py", r"VERIFY_ALL PASS", ""),
     ("kernel: carriersets (working copy)", "kernel/carriersets", "python3 library_verify.py", r"verdict PASS/STIPULATED", ""),
     ("kernel: modal", "kernel", "python3 -m modal.verify", r"ALL PASS", ""),
+    ("kernel: modal slash", "kernel", "python3 -m modal.slash", r"ALL PASS", ""),
     ("workbook: gate", "workbook", "python3 tests/run.py", r"GATE PASSED", ""),
     ("workbook: planted fault", "workbook", "WB_PLANT=not_identity python3 workbook_verified.py", r"8/24 checks passed|16/24 checks passed", "NOT as the identity must fail the Liar checks"),
     ("logic: modus", "logic/modus", "python3 tests/run.py", r"vacuity canary: degenerate carriers distinguishable : yes", ""),

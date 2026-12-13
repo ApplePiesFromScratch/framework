@@ -9,7 +9,10 @@ Propagation Logic, by James Pugmire. Every formal system is a choice of three pa
 - a gradient family **G**;
 - a coherence threshold **θ**.
 
-The single operator P/G→Q reads P under G, and is the same in every system. Logical laws, number systems and
+The single operator P/G→Q reads P under G, and is the same in every system. `kernel/modal/slash.py` runs it as
+one function: not, and, or, implies, necessarily and possibly come out as fields for it, with one given pattern (false
+everywhere), and match the modal engine's six separate cases on every frame of its census; PL-LEAN's `PLC.Slash`
+proves the same readings for every pattern on three worlds. The toll: a two-valued V holding false. Logical laws, number systems and
 calculus come out as consequences of the V you choose. When a move would leave V, the system refuses (θ) or grows V
 on purpose; it never quietly lands on a wrong value.
 

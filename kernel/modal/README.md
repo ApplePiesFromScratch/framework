@@ -121,3 +121,13 @@ knowledge," that page left the cut. Put it down.
 - Löb false on one of the 23 GL-shaped frames with n<=3.
 
 If any of those fire, the runner prints FAIL and the witness.
+
+---
+
+## One operator
+
+`python3 -m modal.slash` runs P / G → Q as one function, `slash`: at each world, P holds at every world G reaches.
+NOT, AND, OR, IMP, BOX and DIA, which `ev` evaluates as six cases, come out as fields for `slash` with one given
+pattern, false everywhere. On every frame of the census, every valuation of p and q and every world, for the six
+connectives and a list of depth-2 formulas (K, T, 4 among them), the readings match `ev` (1,185,888 readings). A plant,
+implication through a field that ignores P, differs on 515,751. The toll is a two-valued V holding false.
